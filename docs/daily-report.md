@@ -1,5 +1,28 @@
 # 일일 초안 보고서
 
+## 2026-11-28 (자동 실행) — 글 1편 초안 작성 (draft: true)
+- **주제/파일**: 키워드맵 §7 #26 "자동차 의무보험 미가입 과태료 — 기간별 부과 기준과 최소 보장" / `src/content/posts/mandatory-car-insurance-penalty-guide.md` (draft: true, category: insurance). 글 작성·수치 검증은 CLAUDE.md §9에 따라 opus 에이전트에 위임.
+- **근거 출처** (국가법령정보센터, 2026-11-28 조회):
+  - 자동차손해배상 보장법(2026.10.2. 시행) — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202
+  - 같은 법 시행령(2026.9.15. 시행) — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=289683&efYd=20260915&chrClsCd=010202
+  - 시행령 별표 1·2(보장 한도) — https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=169111681&bylClsCd=110201 , https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=169111793&bylClsCd=110201
+  - 시행령 별표 5(과태료) — https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=169111831&bylClsCd=110201
+  - 시행령 별표 6(범칙금) — https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=169111845&bylClsCd=110201
+  - 질서위반행위규제법 시행령 제5조(자진납부 20% 감경) — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287547&efYd=20260630&chrClsCd=010202
+- **확인이 안 되어 뺀 내용/불확실한 사실**:
+  - 미가입 일수를 세는 시작일(만기 다음 날 등): 조문 미확인 → "고지서 기준 확인"으로 표기
+  - 대인·대물 과태료가 고지서에 합산 표시되는지: 미확인 → 관할 기관 확인 안내
+  - 20% 감경 계산 예시는 감경 상한을 적용한 가정값
+  - 보험료, 보험사별 상품, 의무보험 가입 증명이 이전등록 요건인지: 확인하지 않아 쓰지 않음
+- **사람이 검토할 부분**:
+  1. 본문이 공백 제외 약 4,100자로 권장(1,500~2,500자)보다 김 — 줄이려면 "과태료가 줄거나 늘어나는 경우" 절이나 사업용·이륜차 표 행 삭제
+  2. "대인배상Ⅰ·Ⅱ"는 법령 용어가 아니라 보험 상품 통칭 — 표현 확인
+  3. 별표 5 같은 날 개정분(차목 삭제)이 의무보험 금액 행에 영향 없는지 개정 이력 재대조
+  4. 핵심 수치(비사업용 대인 1만원+일 4천원 상한 60만원, 대물 5천원+일 2천원 상한 30만원, 보장 한도 사망 1.5억·부상 3천만·후유장애 1.5억·대물 2천만)를 원문 PDF와 대조
+  5. 별도 opus 검증에서 수치·계산은 원문과 일치 확인. 지적된 내부 링크 문구와 범칙금 제외 사유 1건은 반영함. 범칙금 목록에 사업용 화물·특수·건설기계 100만원 행은 미기재(오류 아님)
+  6. 발행하려면 draft: false 로 직접 전환
+- **npm run build**: 성공 (40 pages built, draft 글 제외)
+
 ## 2026-11-27 (자동 실행) — 글 1편 초안 작성 (draft: true)
 - **주제/파일**: 키워드맵 §7 #30 "자동차세 연식 경감 — 차령 3년부터 적용되는 감경률 계산" / `src/content/posts/car-tax-vehicle-age-reduction.md` (draft: true, category: buying)
 - **근거 출처** (국가법령정보센터, 2026-11-27 조회):
