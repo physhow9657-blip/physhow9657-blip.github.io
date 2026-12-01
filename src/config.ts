@@ -64,15 +64,18 @@ export const config = {
   },
 
   /* 4. 애드센스 -----------------------------------------------------------
-   * 승인 전에는 enabled: false 로 두세요. 광고 스크립트가 아예 로드되지 않습니다.
-   * 승인 후: enabled → true, client → ca-pub-숫자16자리, slots → 광고 단위 ID */
+   * enabled: true 이면 <head>에 애드센스 로더 스크립트와 소유권 확인 메타 태그가 들어갑니다.
+   *   (심사 신청·사이트 소유권 확인에 필요)
+   * slots 는 승인 후 광고 단위 ID로 채웁니다. 비어 있으면 광고 요청이 나가지 않습니다. */
   adsense: {
-    enabled: false,
-    client: 'ca-pub-XXXXXXXXXXXXXXXX',
+    // 심사 신청(2026-12-01)을 위해 로더 스크립트만 켜 둡니다. 광고 단위 ID(slots)는
+    // 비워 두어 승인 전에는 빈 광고 요청이 나가지 않습니다. 승인 후 슬롯 ID를 채우면 광고가 게재됩니다.
+    enabled: true,
+    client: 'ca-pub-6375721076888266',
     slots: {
-      top: '0000000000',
-      mid: '0000000000',
-      bottom: '0000000000',
+      top: '',
+      mid: '',
+      bottom: '',
     },
   },
 
