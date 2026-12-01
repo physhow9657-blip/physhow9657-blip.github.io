@@ -1,5 +1,28 @@
 # 일일 초안 보고서
 
+## 2026-12-01 (자동 실행) — 글 1편 초안 작성 (draft: true)
+- **주제/파일**: 키워드맵 §7 #32 "자동차세 분납" / `src/content/posts/car-tax-installment-payment.md` (draft: true, category: running). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
+- **근거 출처** (2026-12-01 직접 열람):
+  - 지방세법 제128조 — https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=지방세법&joNo=012800&mode=11
+  - 지방세법 시행령 제125조 — https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=지방세법 시행령&joNo=012500&mode=11
+  - 지방세징수법 제25조(고지유예·분할고지) — https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=지방세징수법&joNo=002500&mode=11
+  - 강원특별자치도 자동차세 안내 — https://state.gwd.go.kr/portal/administration/non-taxReceipt/localTaxes/carproperty
+  - 서울시 자동차세 안내(분납 내용 없음, ETAX 운영 사실만 사용) — https://news.seoul.go.kr/gov/archives/200212
+- **확인이 안 되어 뺀 내용/불확실한 사실**:
+  - 키워드맵의 "대상 세액·신청 시기"는 조문에 없음 → 글에 "법에 없음, 지자체 확인"으로 표기
+  - 신청 마감일·경로(위택스 가능 여부)·다음 해 자동 연장 여부 미확인
+  - 연세액 10만원 이하(제128조 제4항) 시 분납 가능 여부 미확인
+  - 분납 회차의 지방교육세 분할 방식은 "추정"
+  - 6월·12월 납기 표는 조문 이미지라 텍스트 확인 불가 — 강원도 안내·기존 글로 맞춤
+  - 위택스는 열람 못 해 출처에 넣지 않음
+- **사람이 검토할 부분**:
+  1. 납기 표(6월 16~30일, 12월 16~31일)와 제128조 제1항 단서(4분의 1씩 4회, 비영업용 승용차 2분의 1)를 원문과 대조
+  2. 기존 연납 글 72행의 "분할납부(3월·9월)" 표현이 이 글(3·6·9·12월 4회)과 다름 — 어느 쪽이 맞는지 확인(기존 글은 수정하지 않음)
+  3. 위택스 분납 신청 메뉴 확인 후 FAQ 보강
+  4. 계산 예시는 가정값(1,998cc 비영업용 승용차, 차령 경감 없음, cc당 200원, 지방교육세 30%): 1회 자동차세 99,900원, 지방교육세 29,970원(추정), 합계 129,870원, 연 519,480원 — 검산 완료
+  5. 별도 opus 검증은 아직 하지 않음(§9). 발행하려면 draft: false 로 직접 전환
+- **npm run build**: 성공 (46 pages built)
+
 ## 2026-11-30 (자동 실행) — 글 1편 초안 작성 (draft: true)
 - **주제/파일**: 키워드맵 §7 #27 "교통사고 과실비율 기준 — 사고 유형별 비율과 합의금 계산 구조" / `src/content/posts/car-accident-fault-ratio-guide.md` (draft: true, category: insurance). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
 - **근거 출처** (2026-11-30 조회):
