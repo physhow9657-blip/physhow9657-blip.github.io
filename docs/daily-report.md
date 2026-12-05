@@ -1,5 +1,28 @@
 # 일일 초안 보고서
 
+## 2026-12-05 (자동 실행) — 글 1편 초안 작성 (draft: true)
+- **주제/파일**: 키워드맵 §7 #33 "자동차 압류·저당 조회와 해제 절차" / `src/content/posts/car-seizure-mortgage-check-release-guide.md` (draft: true, category: buying). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
+- **근거 출처** (2026-12-05 직접 열람):
+  - 자동차등록령(2026.3.24. 시행) 제3·8조의2·12·28·31·35조 — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284647&chrClsCd=010202&urlMode=lsInfoP&efYd=20260324&ancYnChk=0
+  - 자동차관리법(2026.12.17. 시행 예정 판본) 제13조·제14조~제14조의3 — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286989&chrClsCd=010202&urlMode=lsInfoP&efYd=20261217&ancYnChk=0
+  - 자동차등록규칙(2026.6.3. 시행) 제41조의2 — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286693&chrClsCd=010202&urlMode=lsInfoP&efYd=20260603&ancYnChk=0
+  - 자동차 등 특정동산 저당법 시행령 별지 제4호서식(2015.11.4. 개정판) — https://law.go.kr/flDownload.do?flSeq=29371216
+  - 송파구청 저당말소 안내(2022-10-13 수정) — https://www.songpa.go.kr/www/contents.do?key=2091&
+  - 구로구청 저당권등록 안내(2025-01-22 수정) — http://www.guro.go.kr/www/contents.do?key=3235
+  - 자동차365 메인(메뉴만) https://www.car365.go.kr/ , 정책브리핑(2020-12-23) https://www.korea.kr/news/policyNewsView.do?newsId=148881561
+- **확인이 안 되어 뺀 내용/불확실한 사실**:
+  - gov.kr 등 접근 불가, 국세징수법·지방세징수법 압류 해제 조문 본문 미열람 → 조문번호 인용 안 함
+  - 등록원부 발급·열람 수수료, 제3자 열람 범위, 체납액 일괄 납부 창구, 법원 압류 해제 세부, 압류 상태 이전등록 접수 여부는 "확인 필요"
+  - '환가가치 없음' 차령 기준, 대행 비용 범위는 뺌
+  - 저당 말소 서식은 2015년판(현행 여부 미확인), 등록면허세 15,000원은 구청 안내만 근거(법령 미확인)
+- **사람이 검토할 부분**:
+  1. 현재 시행 중인 자동차관리법 판본과 대조(열람한 것은 2026.12.17. 시행 예정판)
+  2. 압류 갑부 기재 서술은 등록령 제35조제4호·제8조의2 기반 — 직접 규정 조문인지 확인
+  3. 구청 수수료 안내가 2022·2025년 기준이라 현행 금액 확인 필요(검산 가정: 15,000+1,000=16,000원)
+  4. 본문 약 2,536자(공백 제외)로 상한 약간 초과, 제목 46자(권장보다 짧음)
+  5. 별도 opus 검증은 아직 하지 않음(§9). 발행하려면 draft: false 로 직접 전환
+- **npm run build**: 성공 (47 pages built)
+
 ## 2026-12-04 (자동 실행) — 글 1편 초안 작성 (draft: true)
 - **주제/파일**: 키워드맵 §7 #36 "하이패스·통행료 — 미납 조회·납부와 경차·전기차 감면" / `src/content/posts/highway-toll-unpaid-discount-guide.md` (draft: true, category: running). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
 - **근거 출처** (직접 열람):
