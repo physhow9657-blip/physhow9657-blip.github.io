@@ -1,5 +1,28 @@
 # 일일 초안 보고서
 
+## 2026-12-10 (자동 실행) — 글 1편 초안 작성 (draft: true)
+- **주제/파일**: 키워드맵 §7 #40 "이륜차 의무보험 — 가입 기준·미가입 과태료" / `src/content/posts/motorcycle-mandatory-insurance-guide.md` (draft: true, category: insurance). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
+- **근거 출처** (2026-12-10 직접 열람):
+  - 자동차손해배상 보장법(2026.10.2. 시행) 제2·5·5의2·6·8·46·48·50조 — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&chrClsCd=010202&urlMode=lsInfoP&efYd=20261002
+  - 같은 법 시행령(2026.9.15. 시행) 및 별표 5(과태료)·별표 6(범칙금) — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=289683&chrClsCd=010202&urlMode=lsInfoP&efYd=20260915
+  - 자동차관리법(2026.6.3. 시행) 제2·3·48조 — https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=280137&chrClsCd=010202&urlMode=lsInfoP&efYd=20260603
+  - 금융감독원 보도자료(2023-06-27) — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=128496&menuNo=200218
+  - 금융감독원 보도자료(2025-12-15) — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=208140&menuNo=200218
+- **확인이 안 되어 뺀 내용/불확실한 사실**:
+  - 배기량 구간별 의무보험료 금액(공시 자료 미확인 → 구조만 설명), 배기량의 요율 반영 방식
+  - 전동킥보드 등 개인형 이동장치의 의무보험 여부(범위 밖, '확인 필요')
+  - 2025-12 금감원 개선안(할인등급 승계, 시간제 보험 연령 확대)의 실제 시행 여부
+  - 가입명령 미이행 1년 경과 시 직권 사용폐지의 근거 조문
+- **사람이 검토할 부분**:
+  1. "정기검사는 의무보험 가입 차만" 서술은 기존 정기검사 글 근거, 오늘 원문 재열람 안 함
+  2. 50cc 미만 포함 해석은 자동차관리법 제3조·금감원 안내 조합
+  3. 가입 의무 면제 승인(법 제5조의2)의 이륜차 적용 방식 미확인
+  4. 금감원 평균 보험료(유상 103.1만원/가정용 17.9만원)는 담보 전체 평균 — 표현 적절성 확인
+  5. 분량이 권장(2,500자)보다 길어(약 5,400자) 줄일지 판단 필요
+  6. instaKeyword "바이크보험" 중복 여부, 별도 opus 검증은 미실시(§9). 발행하려면 draft: false 로 직접 전환
+- **npm run build**: 성공 (53 pages built)
+
+
 ## 2026-12-09 (자동 실행) — 글 1편 초안 작성 (draft: true)
 - **주제/파일**: 키워드맵 §7 #25 "자동차보험 운전자 범위·연령 특약" / `src/content/posts/driver-scope-age-rider-guide.md` (draft: true, category: insurance). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
 - **근거 출처** (2026-12-09 직접 열람):
