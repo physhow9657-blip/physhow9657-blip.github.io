@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" viewBox="0 0 1280 688" role="img" aria-labelledby="t d">
+<title id="t">비용처리, 이 순서로 확인</title>
+<desc id="d">복식부기 → 감가상각 5년·연 800만원 → 운행기록 → 업무전용보험</desc>
+<rect x="0.0" y="0.0" width="1280.0" height="2000.0" rx="0" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1280.0" height="8.0" rx="0" fill="#0d3f67"/>
+<text x="64.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#d94f04" text-anchor="start" letter-spacing="1.6">업무용 승용차</text>
+<text x="1216.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="600" fill="#626b7b" text-anchor="end">AutoCost Lab</text>
+<text x="64.0" y="120.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="44" font-weight="700" fill="#12151c" text-anchor="start">비용처리, 이 순서로 확인</text>
+<text x="64.0" y="160.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="400" fill="#626b7b" text-anchor="start">복식부기 → 감가상각 5년·연 800만원 → 운행기록 → 업무전용보험</text>
+<rect x="64.0" y="196.0" width="270.0" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="98.0" cy="234" r="18" fill="#d94f04"/>
+<text x="98.0" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="126.0" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">복식부기 여부</text>
+<text x="88.0" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">간편장부는 적용 대상 아님</text>
+<text x="346.0" y="284.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="700" fill="#9aa4b2" text-anchor="middle">→</text>
+<rect x="358.0" y="196.0" width="270.0" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="392.0" cy="234" r="18" fill="#d94f04"/>
+<text x="392.0" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="420.0" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">감가상각</text>
+<text x="382.0" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">5년 정액법 · 1대당 연 800만원</text>
+<text x="382.0" y="303.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">한도</text>
+<text x="640.0" y="284.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="700" fill="#9aa4b2" text-anchor="middle">→</text>
+<rect x="652.0" y="196.0" width="270.0" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="686.0" cy="234" r="18" fill="#d94f04"/>
+<text x="686.0" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="714.0" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">운행기록부</text>
+<text x="676.0" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">관련비용 1,500만원 초과 시</text>
+<text x="676.0" y="303.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">필요</text>
+<text x="934.0" y="284.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="700" fill="#9aa4b2" text-anchor="middle">→</text>
+<rect x="946.0" y="196.0" width="270.0" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="980.0" cy="234" r="18" fill="#d94f04"/>
+<text x="980.0" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1008.0" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">업무전용보험</text>
+<text x="970.0" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">2대째부터 미가입이면 0%</text>
+<rect x="64.0" y="388.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="64.0" y="406.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="90.0" y="448.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">800만원</text>
+<text x="90.0" y="482.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">감가상각 연 한도</text>
+<text x="90.0" y="506.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">1대당</text>
+<rect x="454.0" y="388.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="454.0" y="406.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="480.0" y="448.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">1,500만원</text>
+<text x="480.0" y="482.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">업무비율 100% 기준</text>
+<text x="480.0" y="506.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">연 관련비용</text>
+<rect x="844.0" y="388.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="844.0" y="406.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="870.0" y="448.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">1,120~1,428만원</text>
+<text x="870.0" y="482.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">5,000만원 차 인정액 예시</text>
+<text x="870.0" y="506.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">관련비용 1,600만원</text>
+<rect x="64.0" y="574.0" width="1152.0" height="50.0" rx="12" fill="#f6f7f9"/>
+<rect x="64.0" y="574.0" width="5.0" height="50.0" rx="2.5" fill="#a86a12"/>
+<text x="84.0" y="600.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#343b49" text-anchor="start">2026년 발생 비용부터 2대째 업무전용자동차보험 미가입은 업무사용비율 0%가 적용됩니다.</text>
+<line x1="64" y1="652" x2="1216" y2="652" stroke="#e2e6ec" stroke-width="1"/>
+<text x="64.0" y="674.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#626b7b" text-anchor="start">AutoCost Lab · 2026년 12월 기준 · 계산 예시는 가정값</text>
+</svg>

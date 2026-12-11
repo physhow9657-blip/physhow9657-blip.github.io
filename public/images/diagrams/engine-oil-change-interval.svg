@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" viewBox="0 0 1280 908" role="img" aria-labelledby="t d">
+<title id="t">1만km vs 1만5천km</title>
+<desc id="d">매뉴얼 기준과 가혹 조건, 연간 비용 차이</desc>
+<rect x="0.0" y="0.0" width="1280.0" height="2000.0" rx="0" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1280.0" height="8.0" rx="0" fill="#0d3f67"/>
+<text x="64.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#d94f04" text-anchor="start" letter-spacing="1.6">엔진오일</text>
+<text x="1216.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="600" fill="#626b7b" text-anchor="end">AutoCost Lab</text>
+<text x="64.0" y="120.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="44" font-weight="700" fill="#12151c" text-anchor="start">1만km vs 1만5천km</text>
+<text x="64.0" y="160.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="400" fill="#626b7b" text-anchor="start">매뉴얼 기준과 가혹 조건, 연간 비용 차이</text>
+<rect x="64.0" y="196.0" width="564.0" height="186.0" rx="16" fill="#f6f7f9"/>
+<rect x="64.0" y="196.0" width="564.0" height="52.0" rx="16" fill="#0d3f67"/>
+<rect x="64.0" y="232.0" width="564.0" height="16.0" rx="0" fill="#0d3f67"/>
+<text x="88.0" y="230.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">일반 조건</text>
+<circle cx="90.0" cy="268" r="3.5" fill="#0d3f67"/>
+<text x="106.0" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">15,000km 또는 12개월</text>
+<circle cx="90.0" cy="306" r="3.5" fill="#0d3f67"/>
+<text x="106.0" y="312.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">둘 중 먼저 오는 시점</text>
+<circle cx="90.0" cy="344" r="3.5" fill="#0d3f67"/>
+<text x="106.0" y="350.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">가솔린 매뉴얼 기준</text>
+<rect x="652.0" y="196.0" width="564.0" height="186.0" rx="16" fill="#f6f7f9"/>
+<rect x="652.0" y="196.0" width="564.0" height="52.0" rx="16" fill="#d94f04"/>
+<rect x="652.0" y="232.0" width="564.0" height="16.0" rx="0" fill="#d94f04"/>
+<text x="676.0" y="230.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">가혹 조건</text>
+<circle cx="678.0" cy="268" r="3.5" fill="#d94f04"/>
+<text x="694.0" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">7,500km 또는 6개월</text>
+<circle cx="678.0" cy="306" r="3.5" fill="#d94f04"/>
+<text x="694.0" y="312.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">기아 매뉴얼 기준</text>
+<circle cx="678.0" cy="344" r="3.5" fill="#d94f04"/>
+<text x="694.0" y="350.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">해당 조건 12가지</text>
+<circle cx="68" cy="424" r="5" fill="#d94f04"/>
+<text x="82.0" y="431.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="start">연 12,000km · 1회 8만원 가정</text>
+<text x="64.0" y="488.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">1만km 주기</text>
+<rect x="476.0" y="466.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="466.0" width="538.0" height="24.0" rx="6" fill="#d94f04"/>
+<text x="1216.0" y="485.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#d94f04" text-anchor="end">연 9.6만원</text>
+<text x="64.0" y="550.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">1만5천km 주기</text>
+<rect x="476.0" y="528.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="528.0" width="446.5" height="24.0" rx="6" fill="#0d3f67"/>
+<text x="1216.0" y="547.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="end">연 8만원</text>
+<rect x="64.0" y="608.0" width="567.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="64.0" y="626.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="90.0" y="668.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">12가지</text>
+<text x="90.0" y="702.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">가혹 조건 항목</text>
+<text x="90.0" y="726.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">짧은 거리·정체 포함</text>
+<rect x="649.0" y="608.0" width="567.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="649.0" y="626.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="675.0" y="668.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">1만 6천원</text>
+<text x="675.0" y="702.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">연간 비용 차이</text>
+<text x="675.0" y="726.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">가정 계산</text>
+<rect x="64.0" y="794.0" width="1152.0" height="50.0" rx="12" fill="#f6f7f9"/>
+<rect x="64.0" y="794.0" width="5.0" height="50.0" rx="2.5" fill="#a86a12"/>
+<text x="84.0" y="820.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#343b49" text-anchor="start">도심 위주의 짧은 운행은 가혹 조건에 해당할 수 있습니다. 차량 매뉴얼로 확인하세요.</text>
+<line x1="64" y1="872" x2="1216" y2="872" stroke="#e2e6ec" stroke-width="1"/>
+<text x="64.0" y="894.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#626b7b" text-anchor="start">AutoCost Lab · 2026년 12월 기준 · 계산 예시는 가정값</text>
+</svg>

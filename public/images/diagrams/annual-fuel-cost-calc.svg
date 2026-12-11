@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" viewBox="0 0 1280 1040" role="img" aria-labelledby="t d">
+<title id="t">연간 주유비, 세 숫자면 끝</title>
+<desc id="d">연 주행거리 ÷ 연비 × 리터당 가격</desc>
+<rect x="0.0" y="0.0" width="1280.0" height="2000.0" rx="0" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1280.0" height="8.0" rx="0" fill="#0d3f67"/>
+<text x="64.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#d94f04" text-anchor="start" letter-spacing="1.6">유지비 계산</text>
+<text x="1216.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="600" fill="#626b7b" text-anchor="end">AutoCost Lab</text>
+<text x="64.0" y="120.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="44" font-weight="700" fill="#12151c" text-anchor="start">연간 주유비, 세 숫자면 끝</text>
+<text x="64.0" y="160.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="400" fill="#626b7b" text-anchor="start">연 주행거리 ÷ 연비 × 리터당 가격</text>
+<rect x="64.0" y="196.0" width="1152.0" height="132.0" rx="16" fill="#0d3f67"/>
+<text x="640.0" y="244.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">연간 주유비 = 연 주행거리 ÷ 연비 × 리터당 가격</text>
+<text x="640.0" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#d7e4f0" text-anchor="middle">예: 15,000km ÷ 12km/L × 1,700원 = 약 212만원</text>
+<circle cx="68" cy="370" r="5" fill="#d94f04"/>
+<text x="82.0" y="377.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="start">같은 1만 5,000km · 리터당 1,700원 가정</text>
+<text x="64.0" y="434.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">연비 10km/L</text>
+<rect x="476.0" y="412.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="412.0" width="538.0" height="24.0" rx="6" fill="#b3261e"/>
+<text x="1216.0" y="431.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#b3261e" text-anchor="end">약 255만원</text>
+<text x="64.0" y="496.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">연비 11km/L</text>
+<rect x="476.0" y="474.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="474.0" width="489.6" height="24.0" rx="6" fill="#0d3f67"/>
+<text x="1216.0" y="493.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="end">약 232만원</text>
+<text x="64.0" y="558.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">연비 12km/L</text>
+<rect x="476.0" y="536.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="536.0" width="446.5" height="24.0" rx="6" fill="#d94f04"/>
+<text x="1216.0" y="555.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#d94f04" text-anchor="end">약 212만원</text>
+<text x="64.0" y="620.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">연비 14km/L</text>
+<rect x="476.0" y="598.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="598.0" width="382.0" height="24.0" rx="6" fill="#0d3f67"/>
+<text x="1216.0" y="617.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="end">약 182만원</text>
+<text x="64.0" y="682.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">연비 16km/L</text>
+<rect x="476.0" y="660.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="660.0" width="333.6" height="24.0" rx="6" fill="#0d3f67"/>
+<text x="1216.0" y="679.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="end">약 159만원</text>
+<rect x="64.0" y="740.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="64.0" y="758.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="90.0" y="800.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">212만원</text>
+<text x="90.0" y="834.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">연비 12km/L</text>
+<text x="90.0" y="858.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">15,000km 기준</text>
+<rect x="454.0" y="740.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="454.0" y="758.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="480.0" y="800.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">255만원</text>
+<text x="480.0" y="834.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">연비 10km/L</text>
+<text x="480.0" y="858.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">같은 조건</text>
+<rect x="844.0" y="740.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="844.0" y="758.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="870.0" y="800.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">+43만원</text>
+<text x="870.0" y="834.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">연비 2km/L 차이</text>
+<text x="870.0" y="858.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">연간 부담 차이</text>
+<rect x="64.0" y="926.0" width="1152.0" height="50.0" rx="12" fill="#f6f7f9"/>
+<rect x="64.0" y="926.0" width="5.0" height="50.0" rx="2.5" fill="#a86a12"/>
+<text x="84.0" y="952.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#343b49" text-anchor="start">유가와 연비는 가정값입니다. 내 차 평균연비와 실제 주유 금액으로 바꿔 계산하세요.</text>
+<line x1="64" y1="1004" x2="1216" y2="1004" stroke="#e2e6ec" stroke-width="1"/>
+<text x="64.0" y="1026.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#626b7b" text-anchor="start">AutoCost Lab · 2026년 12월 기준 · 계산 예시는 가정값</text>
+</svg>

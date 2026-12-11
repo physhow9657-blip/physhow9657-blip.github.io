@@ -2,6 +2,7 @@
 title: "엔진오일 교환 주기 1만km vs 1만5천km(2026) — 가혹 조건 자가진단과 연간 비용 계산"
 description: "엔진오일을 1만km마다 바꿀지, 매뉴얼대로 1만5천km에 바꿀지 정리했습니다. 기아 매뉴얼의 가혹 조건 12개 항목으로 자가진단하고, 연 주행거리별 교환 횟수와 연간 비용을 가정으로 계산했습니다."
 pubDate: 2026-11-17
+updatedDate: 2026-12-11
 category: running
 tags:
   - 엔진오일 교환주기
@@ -30,9 +31,23 @@ faq:
 
 > **3초 요약** — 일반 조건이면 매뉴얼 15,000km, 가혹 조건이면 매뉴얼의 단축 주기(기아 예시 7,500km)를 따르고, 1만km는 그 사이의 절충안입니다.
 
+같은 차라도 조건에 따라 교환 주기가 절반으로 줄어듭니다. 비용 차이도 함께 봤습니다.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/engine-oil-change-interval.svg" alt="1만km vs 1만5천km 인포그래픽 — 일반 조건 / 가혹 조건, 1만km 주기 연 9.6만원, 1만5천km 주기 연 8만원" width="1280" height="908" loading="lazy" decoding="async" />
+  <figcaption>일반 15,000km·12개월, 가혹 7,500km·6개월. 연 12,000km 기준 연간 비용 차이는 약 1만 6천원입니다.</figcaption>
+</figure>
+
 ## 매뉴얼에는 실제로 뭐라고 적혀 있나
 
 제조사 공식 온라인 매뉴얼에서 직접 확인한 내용만 적습니다.
+
+오일 상태는 딥스틱으로 직접 확인할 수 있습니다.
+
+<figure class="post-figure">
+  <img src="/images/photos/engine-oil-dipstick.jpg" alt="딥스틱 끝의 오일 색과 양으로 교환 시기를 가늠합니다. 매뉴얼 주기와 함께 보세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  <figcaption>딥스틱 끝의 오일 색과 양으로 교환 시기를 가늠합니다. 매뉴얼 주기와 함께 보세요. (AI 생성 이미지)</figcaption>
+</figure>
 
 | 출처 | 일반 조건 | 가혹 조건 |
 | --- | --- | --- |

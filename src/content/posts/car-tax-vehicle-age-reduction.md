@@ -2,6 +2,7 @@
 title: "자동차세 연식 경감 2026 — 차령 3년부터 5%씩, 12년 최대 50% 계산법"
 description: "비영업용 승용차 자동차세는 차령 3년부터 해마다 5%씩 줄어 12년 이상이면 50%까지 경감됩니다. 지방세법 제127조 계산식, 차령 세는 법, 배기량별 차령 표와 연납 공제와의 관계를 정리했습니다."
 pubDate: 2026-11-27
+updatedDate: 2026-12-11
 category: running
 draft: false
 tags:
@@ -39,6 +40,13 @@ faq:
 > **3초 요약** — 경감률 = 5% × (차령 − 2). 차령 3년에 5%, 12년 이상 50%가 상한입니다.
 
 배기량별 기본 세액과 6월·12월 납부 구조는 [자동차세 계산법 2026](/posts/car-tax-annual-calc/)에 정리했습니다. 이 글은 그 표에서 빠진 **차령 경감**만 다룹니다.
+
+차령이 쌓일수록 세액이 어떻게 줄어드는지 계단식으로 봤습니다.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/car-tax-vehicle-age-reduction.svg" alt="차령 3년부터 매년 5% 인포그래픽 — 차령 3년 5%, 차령 5년 15%, 차령 8년 30%" width="1280" height="874" loading="lazy" decoding="async" />
+  <figcaption>차령 3년 5%부터 12년 이상 50%까지. 1,998cc는 519,480원에서 259,740원까지 내려갑니다.</figcaption>
+</figure>
 
 ## 법 조문 계산식 — 기분세액 기준
 

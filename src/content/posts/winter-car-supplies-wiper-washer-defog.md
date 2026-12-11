@@ -35,6 +35,13 @@ faq:
 
 이 글은 특정 제품 순위를 매기지 않고 **고르는 기준**을 다룹니다. 제품명·가격은 시점마다 달라 확인하지 않은 값을 쓰지 않았습니다.
 
+시야가 안 닦이는 원인은 대부분 셋 중 하나입니다. 순서대로 확인하세요.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/winter-car-supplies-wiper-washer-defog.svg" alt="안 닦이는 이유는 셋 인포그래픽 — 와이퍼 → 워셔액 → 김서림 → 보조 수단, 워셔액 어는점 기준 최저기온, 어는점이 올라감 물 섞으면" width="1280" height="688" loading="lazy" decoding="async" />
+  <figcaption>와이퍼 고무 → 워셔액 어는점 → 김서림. 방지제보다 에어컨 제습과 외기 모드가 먼저입니다.</figcaption>
+</figure>
+
 ## 증상으로 원인 찾기
 
 | 증상 | 가장 흔한 원인 | 먼저 할 일 |
@@ -45,6 +52,13 @@ faq:
 | 안쪽 유리에 김이 서린다 | 실내 습기 | 에어컨(A/C) 켜고 외기 모드 |
 | 앞유리 안쪽이 뿌옇게 마른다 | 실내 먼지·필터 막힘 | 실내 공조 필터 점검 |
 | 유리에 기름막이 생겨 번진다 | 세차 약품·매연 잔여물 | 유리 세정 후 와이퍼 점검 |
+
+겨울 아침에는 고무가 굳어 유리에 붙어 있습니다.
+
+<figure class="post-figure">
+  <img src="/images/photos/winter-wiper-washer.jpg" alt="성에가 낀 앞유리와 와이퍼. 무리하게 작동하면 고무가 갈라질 수 있습니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  <figcaption>성에가 낀 앞유리와 와이퍼. 무리하게 작동하면 고무가 갈라질 수 있습니다. (AI 생성 이미지)</figcaption>
+</figure>
 
 증상을 나눠 보면 "용품을 사야 하는 경우"와 "설정만 바꾸면 되는 경우"가 갈립니다. 김서림은 대부분 설정 문제입니다.
 

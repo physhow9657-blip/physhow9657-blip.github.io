@@ -33,6 +33,13 @@ faq:
 
 > **3초 요약** — 같은 금리라도 기간이 길면 총이자가 크게 늘고, 같은 기간이라도 금리 10%p 차이면 총이자가 2배 넘게 벌어집니다.
 
+금리와 기간을 바꿔가며 총이자가 어떻게 달라지는지 표로 묶었습니다.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/used-car-installment-interest-calc.svg" alt="2,000만원, 총이자는 인포그래픽 — 조건·총이자, 금리 8%→18% 약 2.4배, 36→60개월 약 1.7배" width="1280" height="716" loading="lazy" decoding="async" />
+  <figcaption>2,000만원 원리금균등 가정. 연 8%·36개월 256만원, 연 18%면 603만원까지 늘어납니다.</figcaption>
+</figure>
+
 ## 월 납입금 계산식
 
 원리금균등 방식에서 월 납입금은 아래 식으로 계산합니다.

@@ -2,6 +2,7 @@
 title: "이륜차 의무보험 2026 — 50cc 스쿠터도 가입 대상, 미가입 과태료 최대 30만원과 보험료 구조"
 description: "이륜차는 배기량·정격출력과 관계없이 대인Ⅰ·대물 의무보험 가입 대상입니다. 미가입 과태료는 대인·대물을 합쳐 10일 이내 9천원, 이후 하루 1,800원씩 늘어 최대 30만원입니다. 자동차손해배상 보장법 시행령 별표 5 원문 기준으로 정리했습니다."
 pubDate: 2026-12-10
+updatedDate: 2026-12-11
 category: insurance
 draft: false
 tags:
@@ -38,9 +39,23 @@ faq:
 
 자동차 전체의 의무보험 제도와 과태료는 [자동차 의무보험 미가입 과태료 글](/posts/mandatory-car-insurance-penalty-guide/)에 정리했습니다. 이 글은 **이륜차에만 다르게 적용되는 부분**을 다룹니다.
 
+스쿠터도 자동차와 같은 의무보험 대상입니다. 한도와 과태료를 함께 봤습니다.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/motorcycle-mandatory-insurance-guide.svg" alt="50cc 스쿠터도 가입 대상 인포그래픽 — 대인 최대 20만원 / 대물 최대 10만원, 대인 사망 한도 1억 5,000만원, 대물 한도 2,000만원" width="1280" height="630" loading="lazy" decoding="async" />
+  <figcaption>대인 사망 1억 5,000만원, 대물 2,000만원. 미가입 과태료는 대인 20만원 + 대물 10만원이 상한입니다.</figcaption>
+</figure>
+
 ## 이륜차도 의무보험 대상인 이유
 
 근거 조문은 세 개입니다.
+
+배기량이 작아도 도로에서는 자동차와 같은 의무보험 대상입니다.
+
+<figure class="post-figure">
+  <img src="/images/photos/scooter-city.jpg" alt="50cc 스쿠터도 대인Ⅰ·대물 의무보험에 가입해야 합니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  <figcaption>50cc 스쿠터도 대인Ⅰ·대물 의무보험에 가입해야 합니다. (AI 생성 이미지)</figcaption>
+</figure>
 
 - **자동차손해배상 보장법(이하 자동차손배법) 제2조제1호**: 이 법의 "자동차"는 「자동차관리법」의 적용을 받는 자동차입니다.
 - **자동차관리법 제3조제1항제5호**: 이륜자동차는 "총배기량 또는 정격출력의 크기와 관계없이" 1\~2인을 운송하기에 적합한 이륜의 자동차입니다. 같은 법 시행령 제2조의 적용 제외 목록(건설기계, 농업기계, 군용 차량 등)에 이륜차는 없습니다.

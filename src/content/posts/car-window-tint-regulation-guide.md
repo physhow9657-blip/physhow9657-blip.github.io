@@ -2,6 +2,7 @@
 title: "자동차 썬팅 농도 규정 2026 — 앞유리 70%·운전석 옆유리 40% 투과율 기준과 과태료"
 description: "썬팅 농도는 가시광선 투과율로 봅니다. 도로교통법 시행령은 앞면 창유리 70%, 운전석 좌우 옆면 창유리 40%를 기준으로 정하고, 위반 시 운전자 과태료는 2만원입니다. 예외 차량과 정기검사 확인 범위를 법령 원문으로 정리했습니다."
 pubDate: 2026-12-06
+updatedDate: 2026-12-11
 category: running
 draft: false
 tags:
@@ -35,9 +36,23 @@ faq:
 
 > **3초 요약** — 숫자는 '빛이 들어오는 비율'입니다. 앞유리는 70% 이상, 운전석 줄 옆유리는 40% 이상을 지키세요.
 
+투과율은 숫자가 작을수록 진한 필름입니다. 앞면과 운전석 옆면 기준이 다릅니다.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/car-window-tint-regulation-guide.svg" alt="투과율 70% · 40% 기준 인포그래픽 — 앞면 창유리 70% 이상, 운전석 좌우 옆면 40% 이상, 투과율 40% = 빛의 40%가 들어온다는 뜻" width="1280" height="854" loading="lazy" decoding="async" />
+  <figcaption>앞면 70% 이상, 운전석 좌우 40% 이상. 이보다 낮은 필름은 기준 미달입니다.</figcaption>
+</figure>
+
 ## 투과율이란 — 숫자가 작을수록 진하다
 
 썬팅(틴팅) 농도는 **가시광선 투과율**로 표시합니다. 유리를 통과하는 가시광선의 비율입니다.
+
+시공이 끝나면 투과율을 측정해 기준을 넘는지 확인하세요.
+
+<figure class="post-figure">
+  <img src="/images/photos/tint-film-window.jpg" alt="썬팅 필름을 부착하는 모습. 수치가 낮을수록 어둡고 단속 대상이 됩니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  <figcaption>썬팅 필름을 부착하는 모습. 수치가 낮을수록 어둡고 단속 대상이 됩니다. (AI 생성 이미지)</figcaption>
+</figure>
 
 - 투과율 70%: 빛의 70%가 들어옵니다. 비교적 밝습니다.
 - 투과율 40%: 빛의 40%만 들어옵니다.

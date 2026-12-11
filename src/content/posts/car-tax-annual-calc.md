@@ -33,6 +33,13 @@ faq:
 
 > **3초 요약** — 배기량 × cc당 세율에 지방교육세 30%를 더하면 연 세액입니다. 1,998cc는 연 519,480원.
 
+배기량 구간만 확인하면 연 세액이 대략 나옵니다. 세율과 예시 금액을 함께 봤습니다.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/car-tax-annual-calc.svg" alt="배기량으로 계산하는 연 세액 인포그래픽 — 1,000cc 이하 80원, 1,000cc 초과 ~ 1,600cc 이하 140원, 1,600cc 초과 200원" width="1280" height="916" loading="lazy" decoding="async" />
+  <figcaption>1,600cc 초과는 cc당 200원. 1,998cc 519,480원, 2,998cc 779,480원(지방교육세 포함).</figcaption>
+</figure>
+
 ## 계산식과 세율
 
 비영업용 승용차 기준으로 적용되는 구간별 세율입니다.

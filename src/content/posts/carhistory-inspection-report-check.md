@@ -34,6 +34,13 @@ faq:
 
 > **3초 요약** — 점검일 120일 이내인지, 압류·저당이 없는지, 사고·수리 표기와 주행거리가 맞는지 먼저 봅니다.
 
+계약서에 서명하기 전에 볼 순서를 다섯 단계로 정리했습니다.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/carhistory-inspection-report-check.svg" alt="계약 전 5분 체크 순서 인포그래픽 — 점검일 확인 → 압류·저당 → 주행거리 → 사고·수리 → 보증 서면, 기록부 유효 기준 120일, 먼저 볼 항목 3가지" width="1280" height="688" loading="lazy" decoding="async" />
+  <figcaption>점검일 120일 확인부터 보증 서면까지. 압류·주행거리·사고 표기를 먼저 봅니다.</figcaption>
+</figure>
+
 ## 기록부의 법적 구조
 
 | 구분 | 내용 | 근거 |
@@ -51,6 +58,13 @@ faq:
 ## 5분 체크리스트
 
 ### 1. 서류 기본 정보
+
+판금·도색 여부는 기록부와 실측을 함께 봐야 합니다.
+
+<figure class="post-figure">
+  <img src="/images/photos/paint-thickness-gauge.jpg" alt="도장 두께 측정기로 패널을 확인하는 모습. 두께가 유난히 두꺼우면 판금·도색을 의심합니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  <figcaption>도장 두께 측정기로 패널을 확인하는 모습. 두께가 유난히 두꺼우면 판금·도색을 의심합니다. (AI 생성 이미지)</figcaption>
+</figure>
 
 - 점검일이 **120일 이내**인지 확인합니다. 121일이 지난 기록부는 유효하지 않습니다.
 - 점검 장면 사진이 포함되어 있는지 봅니다.

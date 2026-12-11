@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" viewBox="0 0 1280 880" role="img" aria-labelledby="t d">
+<title id="t">2회를 4회로 나누는 조건</title>
+<desc id="d">연세액의 1/4씩 3·6·9·12월 — 할인은 없습니다</desc>
+<rect x="0.0" y="0.0" width="1280.0" height="2000.0" rx="0" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1280.0" height="8.0" rx="0" fill="#0d3f67"/>
+<text x="64.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#d94f04" text-anchor="start" letter-spacing="1.6">자동차세 분납</text>
+<text x="1216.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="600" fill="#626b7b" text-anchor="end">AutoCost Lab</text>
+<text x="64.0" y="120.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="44" font-weight="700" fill="#12151c" text-anchor="start">2회를 4회로 나누는 조건</text>
+<text x="64.0" y="160.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="400" fill="#626b7b" text-anchor="start">연세액의 1/4씩 3·6·9·12월 — 할인은 없습니다</text>
+<rect x="64.0" y="196.0" width="211.2" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="98.0" cy="234" r="18" fill="#d94f04"/>
+<text x="98.0" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="126.0" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">3월 신청</text>
+<text x="88.0" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">위택스 · 3월 1~31일</text>
+<text x="287.2" y="284.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="700" fill="#9aa4b2" text-anchor="middle">→</text>
+<rect x="299.2" y="196.0" width="211.2" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="333.2" cy="234" r="18" fill="#d94f04"/>
+<text x="333.2" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="361.2" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">3월 1/4 납부</text>
+<text x="323.2" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">1차</text>
+<text x="522.4" y="284.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="700" fill="#9aa4b2" text-anchor="middle">→</text>
+<rect x="534.4" y="196.0" width="211.2" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="568.4" cy="234" r="18" fill="#d94f04"/>
+<text x="568.4" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="596.4" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">6월 1/4</text>
+<text x="558.4" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">2차</text>
+<text x="757.6" y="284.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="700" fill="#9aa4b2" text-anchor="middle">→</text>
+<rect x="769.6" y="196.0" width="211.2" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="803.5999999999999" cy="234" r="18" fill="#d94f04"/>
+<text x="803.6" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="831.6" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">9월 신청·1/4</text>
+<text x="793.6" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">3차</text>
+<text x="992.8" y="284.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="700" fill="#9aa4b2" text-anchor="middle">→</text>
+<rect x="1004.8" y="196.0" width="211.2" height="158.0" rx="16" fill="#f6f7f9"/>
+<circle cx="1038.8" cy="234" r="18" fill="#d94f04"/>
+<text x="1038.8" y="241.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="1066.8" y="238.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">12월 1/4</text>
+<text x="1028.8" y="280.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">4차</text>
+<circle cx="68" cy="396" r="5" fill="#d94f04"/>
+<text x="82.0" y="403.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="start">한 번에 내는 금액</text>
+<text x="64.0" y="460.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">기본 2회 납부</text>
+<rect x="476.0" y="438.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="438.0" width="538.0" height="24.0" rx="6" fill="#0d3f67"/>
+<text x="1216.0" y="457.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="end">연세액의 50%</text>
+<text x="64.0" y="522.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">분납 4회</text>
+<rect x="476.0" y="500.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="500.0" width="269.0" height="24.0" rx="6" fill="#d94f04"/>
+<text x="1216.0" y="519.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#d94f04" text-anchor="end">연세액의 25%</text>
+<rect x="64.0" y="580.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="64.0" y="598.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="90.0" y="640.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">4회</text>
+<text x="90.0" y="674.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">분납 횟수</text>
+<text x="90.0" y="698.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">연세액 1/4씩</text>
+<rect x="454.0" y="580.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="454.0" y="598.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="480.0" y="640.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">2번</text>
+<text x="480.0" y="674.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">신청 기회</text>
+<text x="480.0" y="698.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">3월·9월</text>
+<rect x="844.0" y="580.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="844.0" y="598.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="870.0" y="640.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">없음</text>
+<text x="870.0" y="674.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">분납 할인</text>
+<text x="870.0" y="698.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">연납 공제와 별개</text>
+<rect x="64.0" y="766.0" width="1152.0" height="50.0" rx="12" fill="#f6f7f9"/>
+<rect x="64.0" y="766.0" width="5.0" height="50.0" rx="2.5" fill="#a86a12"/>
+<text x="84.0" y="792.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#343b49" text-anchor="start">신고만 하고 내지 않으면 6월·12월 정기분으로 다시 고지됩니다.</text>
+<line x1="64" y1="844" x2="1216" y2="844" stroke="#e2e6ec" stroke-width="1"/>
+<text x="64.0" y="866.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#626b7b" text-anchor="start">AutoCost Lab · 2026년 12월 기준 · 계산 예시는 가정값</text>
+</svg>

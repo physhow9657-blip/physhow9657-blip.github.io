@@ -667,6 +667,26 @@ blockquote {
   border: 1px solid var(--line);
 }
 
+/* 본문 그림(인포그래픽·사진) + 캡션 */
+.post-figure {
+  margin: 2.25rem 0;
+}
+
+.post-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--bg);
+}
+
+.post-figure figcaption {
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
 .prose hr {
   margin: 2.5rem 0;
 }

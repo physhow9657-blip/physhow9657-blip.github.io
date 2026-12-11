@@ -2,7 +2,7 @@
 title: "자동차 명의이전 절차·서류·기한 2026 — 매매 15일 이내 이전등록 체크리스트"
 description: "중고차를 사고팔 때 이전등록은 매매의 경우 매수한 날부터 15일 이내에 신청해야 합니다(자동차등록령 제26조). 개인 간 거래와 매매업자 거래의 서류 차이, 늦었을 때 범칙금 10만~50만원 기준을 법령 원문으로 정리했습니다."
 pubDate: 2026-11-19
-updatedDate: 2026-11-21
+updatedDate: 2026-12-11
 draft: false
 category: buying
 tags:
@@ -32,6 +32,13 @@ faq:
 
 > **3초 요약** — 기한은 매매 15일, 핵심 서류는 양도증명서와 양도인 인감증명서(또는 본인서명사실확인서), 늦으면 범칙금 최대 50만원.
 
+기한이 지나면 범칙금이 하루 단위로 늘어납니다. 기한과 서류를 먼저 확인하세요.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/car-title-transfer-guide.svg" alt="기한과 서류, 한 장으로 인포그래픽 — 매매 15일, 증여 20일, 상속 6개월" width="1280" height="970" loading="lazy" decoding="async" />
+  <figcaption>매매 15일·증여 20일·상속 6개월. 개인 간 거래는 양도증명서와 인감증명서가 핵심입니다.</figcaption>
+</figure>
+
 ## 이전등록 기한 정리
 
 자동차등록령 제26조 제1항(2026년 6월 3일 시행본 기준)은 사유별 신청 기한을 이렇게 정합니다.
@@ -48,6 +55,13 @@ faq:
 ## 개인 간 거래 필요 서류
 
 자동차등록규칙 제33조(2026년 6월 3일 시행본 기준)는 이전등록신청서(별지 제14호서식)에 아래 서류를 붙이도록 합니다.
+
+서류를 미리 준비하면 15일 기한을 지키기 쉽습니다.
+
+<figure class="post-figure">
+  <img src="/images/photos/registration-docs.jpg" alt="양도증명서와 인감증명서 등 이전등록 서류. 매매업자 거래는 서식이 다릅니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  <figcaption>양도증명서와 인감증명서 등 이전등록 서류. 매매업자 거래는 서식이 다릅니다. (AI 생성 이미지)</figcaption>
+</figure>
 
 | 서류 | 내용 |
 | --- | --- |

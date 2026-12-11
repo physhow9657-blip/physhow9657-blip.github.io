@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" viewBox="0 0 1280 918" role="img" aria-labelledby="t d">
+<title id="t">기한 넘기면 10배</title>
+<desc id="d">부가통행료는 미납 통행료의 10배</desc>
+<rect x="0.0" y="0.0" width="1280.0" height="2000.0" rx="0" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1280.0" height="8.0" rx="0" fill="#0d3f67"/>
+<text x="64.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#d94f04" text-anchor="start" letter-spacing="1.6">통행료 미납</text>
+<text x="1216.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="600" fill="#626b7b" text-anchor="end">AutoCost Lab</text>
+<text x="64.0" y="120.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="44" font-weight="700" fill="#12151c" text-anchor="start">기한 넘기면 10배</text>
+<text x="64.0" y="160.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="400" fill="#626b7b" text-anchor="start">부가통행료는 미납 통행료의 10배</text>
+<circle cx="68" cy="204" r="5" fill="#d94f04"/>
+<text x="82.0" y="211.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="start">통행료 1,000원을 기한 뒤에 냈다면</text>
+<rect x="64.0" y="238.0" width="103.7" height="58.0" rx="8" fill="#0d3f67"/>
+<rect x="171.7" y="238.0" width="1048.3" height="58.0" rx="8" fill="#d94f04"/>
+<text x="695.8" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">부가통행료 포함 10,000원</text>
+<rect x="64.0" y="310.0" width="14.0" height="14.0" rx="3" fill="#0d3f67"/>
+<text x="86.0" y="322.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#343b49" text-anchor="start">기한 내 1,000원</text>
+<circle cx="68" cy="372" r="5" fill="#d94f04"/>
+<text x="82.0" y="379.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="start">감면율</text>
+<text x="64.0" y="436.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">경차 (조건 충족)</text>
+<rect x="476.0" y="414.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="414.0" width="538.0" height="24.0" rx="6" fill="#0d3f67"/>
+<text x="1216.0" y="433.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="end">50%</text>
+<text x="64.0" y="498.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">전기·수소차 2026년</text>
+<rect x="476.0" y="476.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="476.0" width="322.8" height="24.0" rx="6" fill="#0d3f67"/>
+<text x="1216.0" y="495.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="end">30%</text>
+<text x="64.0" y="560.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="500" fill="#12151c" text-anchor="start">전기·수소차 2027년</text>
+<rect x="476.0" y="538.0" width="538.0" height="24.0" rx="6" fill="#eef1f5"/>
+<rect x="476.0" y="538.0" width="215.2" height="24.0" rx="6" fill="#0d3f67"/>
+<text x="1216.0" y="557.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="end">20%</text>
+<rect x="64.0" y="618.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="64.0" y="636.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="90.0" y="678.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">10배</text>
+<text x="90.0" y="712.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">부가통행료</text>
+<text x="90.0" y="736.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">미납 통행료 기준</text>
+<rect x="454.0" y="618.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="454.0" y="636.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="480.0" y="678.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">15일 이상</text>
+<text x="480.0" y="712.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">단계별 납부기간</text>
+<text x="480.0" y="736.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">고지마다</text>
+<rect x="844.0" y="618.0" width="372.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="844.0" y="636.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="870.0" y="678.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">20회</text>
+<text x="870.0" y="712.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">1년 미납 시</text>
+<text x="870.0" y="736.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">바로 부가금 고지</text>
+<rect x="64.0" y="804.0" width="1152.0" height="50.0" rx="12" fill="#f6f7f9"/>
+<rect x="64.0" y="804.0" width="5.0" height="50.0" rx="2.5" fill="#a86a12"/>
+<text x="84.0" y="830.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#343b49" text-anchor="start">하이브리드 감면 항목은 시행령에 없습니다. 경차 조건은 배기량 1,000cc 미만과 크기 기준을 함께 봅니다.</text>
+<line x1="64" y1="882" x2="1216" y2="882" stroke="#e2e6ec" stroke-width="1"/>
+<text x="64.0" y="904.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#626b7b" text-anchor="start">AutoCost Lab · 2026년 12월 기준 · 계산 예시는 가정값</text>
+</svg>

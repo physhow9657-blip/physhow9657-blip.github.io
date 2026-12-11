@@ -34,6 +34,13 @@ faq:
 
 > **3초 요약** — 등록 때는 취득세(승용 7%), 채권 의무 매입, 번호판·수수료가 따로 붙습니다. 취득세에는 지방교육세가 더 붙지 않습니다.
 
+구매할 때 나가는 돈은 네 단계로 정리됩니다. 순서대로 확인하면 빠뜨리기 어렵습니다.
+
+<figure class="post-figure">
+  <img src="/images/diagrams/car-purchase-tax-checklist.svg" alt="차 살 때 내는 돈의 구조 인포그래픽 — 취득세 → 채권 매입 → 등록면허세 → 번호판·대행료, 비영업용 승용 취득세 7%, 취득세에 붙는 지방교육세 0%" width="1280" height="854" loading="lazy" decoding="async" />
+  <figcaption>취득세 → 채권 → 등록면허세 → 번호판·대행료. 자동차 취득세에는 지방교육세가 붙지 않습니다.</figcaption>
+</figure>
+
 ## 구매 때 내는 비용 4가지
 
 | 항목 | 성격 | 기준 | 확인할 점 |

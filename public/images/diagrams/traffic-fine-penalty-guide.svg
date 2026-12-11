@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" viewBox="0 0 1280 762" role="img" aria-labelledby="t d">
+<title id="t">같은 위반, 다른 금액</title>
+<desc id="d">현장 단속은 범칙금+벌점, 무인 단속은 과태료</desc>
+<rect x="0.0" y="0.0" width="1280.0" height="2000.0" rx="0" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1280.0" height="8.0" rx="0" fill="#0d3f67"/>
+<text x="64.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#d94f04" text-anchor="start" letter-spacing="1.6">과태료·범칙금</text>
+<text x="1216.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="600" fill="#626b7b" text-anchor="end">AutoCost Lab</text>
+<text x="64.0" y="120.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="44" font-weight="700" fill="#12151c" text-anchor="start">같은 위반, 다른 금액</text>
+<text x="64.0" y="160.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="400" fill="#626b7b" text-anchor="start">현장 단속은 범칙금+벌점, 무인 단속은 과태료</text>
+<rect x="64.0" y="196.0" width="1152.0" height="48.0" rx="10" fill="#0d3f67"/>
+<text x="80.0" y="227.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">위반</text>
+<text x="517.8" y="227.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">현장 단속</text>
+<text x="874.9" y="227.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">무인 단속</text>
+<rect x="64.0" y="244.0" width="1152.0" height="46.0" rx="0" fill="#f6f7f9" stroke="#e2e6ec" stroke-width="1"/>
+<text x="80.0" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#0d3f67" text-anchor="start">신호위반</text>
+<text x="517.8" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">6만원 + 벌점 15점</text>
+<text x="874.9" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">과태료 7만원</text>
+<rect x="64.0" y="290.0" width="1152.0" height="46.0" rx="0" fill="#ffffff" stroke="#e2e6ec" stroke-width="1"/>
+<text x="80.0" y="320.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#0d3f67" text-anchor="start">속도위반 20km/h 이하</text>
+<text x="517.8" y="320.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">3만원</text>
+<text x="874.9" y="320.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">과태료</text>
+<rect x="64.0" y="336.0" width="1152.0" height="46.0" rx="0" fill="#f6f7f9" stroke="#e2e6ec" stroke-width="1"/>
+<text x="80.0" y="366.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#0d3f67" text-anchor="start">속도위반 60km/h 초과</text>
+<text x="517.8" y="366.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">12만원</text>
+<text x="874.9" y="366.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">과태료</text>
+<rect x="64.0" y="382.0" width="1152.0" height="46.0" rx="0" fill="#ffffff" stroke="#e2e6ec" stroke-width="1"/>
+<text x="80.0" y="412.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#0d3f67" text-anchor="start">일반 주정차</text>
+<text x="517.8" y="412.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">—</text>
+<text x="874.9" y="412.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">4만원 (2시간 이상 5만원)</text>
+<rect x="64.0" y="462.0" width="567.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="64.0" y="480.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="90.0" y="522.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">20%</text>
+<text x="90.0" y="556.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">미납 시 가산</text>
+<text x="90.0" y="580.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">범칙금 1차 기한 후</text>
+<rect x="649.0" y="462.0" width="567.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="649.0" y="480.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="675.0" y="522.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">최대 20%</text>
+<text x="675.0" y="556.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">과태료 감경</text>
+<text x="675.0" y="580.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">의견제출 기한 안에</text>
+<rect x="64.0" y="648.0" width="1152.0" height="50.0" rx="12" fill="#f6f7f9"/>
+<rect x="64.0" y="648.0" width="5.0" height="50.0" rx="2.5" fill="#a86a12"/>
+<text x="84.0" y="674.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#343b49" text-anchor="start">벌점은 20km/h 초과 속도위반부터 부과됩니다.</text>
+<line x1="64" y1="726" x2="1216" y2="726" stroke="#e2e6ec" stroke-width="1"/>
+<text x="64.0" y="748.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#626b7b" text-anchor="start">AutoCost Lab · 2026년 12월 기준 · 계산 예시는 가정값</text>
+</svg>

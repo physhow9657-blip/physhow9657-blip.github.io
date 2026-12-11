@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" viewBox="0 0 1280 850" role="img" aria-labelledby="t d">
+<title id="t">대인 60만 + 대물 30만</title>
+<desc id="d">10일 이내 정액, 이후 하루씩 가산</desc>
+<rect x="0.0" y="0.0" width="1280.0" height="2000.0" rx="0" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1280.0" height="8.0" rx="0" fill="#0d3f67"/>
+<text x="64.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#d94f04" text-anchor="start" letter-spacing="1.6">의무보험 미가입</text>
+<text x="1216.0" y="74.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="600" fill="#626b7b" text-anchor="end">AutoCost Lab</text>
+<text x="64.0" y="120.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="44" font-weight="700" fill="#12151c" text-anchor="start">대인 60만 + 대물 30만</text>
+<text x="64.0" y="160.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="22" font-weight="400" fill="#626b7b" text-anchor="start">10일 이내 정액, 이후 하루씩 가산</text>
+<circle cx="68" cy="204" r="5" fill="#d94f04"/>
+<text x="82.0" y="211.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="700" fill="#12151c" text-anchor="start">둘 다 미가입일 때 상한 90만원</text>
+<rect x="64.0" y="238.0" width="771.8" height="58.0" rx="8" fill="#0d3f67"/>
+<text x="449.9" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">대인 최대 60만원</text>
+<rect x="839.8" y="238.0" width="380.2" height="58.0" rx="8" fill="#d94f04"/>
+<text x="1029.9" y="274.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">대물 최대 30만원</text>
+<rect x="64.0" y="330.0" width="1152.0" height="48.0" rx="10" fill="#0d3f67"/>
+<text x="80.0" y="361.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">미가입 기간</text>
+<text x="598.4" y="361.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">과태료 합계(가정)</text>
+<rect x="64.0" y="378.0" width="1152.0" height="46.0" rx="0" fill="#f6f7f9" stroke="#e2e6ec" stroke-width="1"/>
+<text x="80.0" y="408.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#0d3f67" text-anchor="start">10일 이내</text>
+<text x="598.4" y="408.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">1만 5,000원</text>
+<rect x="64.0" y="424.0" width="1152.0" height="46.0" rx="0" fill="#ffffff" stroke="#e2e6ec" stroke-width="1"/>
+<text x="80.0" y="454.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#0d3f67" text-anchor="start">30일</text>
+<text x="598.4" y="454.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">13만 5,000원</text>
+<rect x="64.0" y="470.0" width="1152.0" height="46.0" rx="0" fill="#f6f7f9" stroke="#e2e6ec" stroke-width="1"/>
+<text x="80.0" y="500.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#0d3f67" text-anchor="start">158일 이상</text>
+<text x="598.4" y="500.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="400" fill="#343b49" text-anchor="start">90만원 (상한)</text>
+<rect x="64.0" y="550.0" width="1152.0" height="150.0" rx="16" fill="#f6f7f9"/>
+<rect x="64.0" y="568.0" width="5.0" height="114.0" rx="2.5" fill="#0d3f67"/>
+<text x="90.0" y="610.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="36" font-weight="700" fill="#0d3f67" text-anchor="start">1년 이하 징역</text>
+<text x="90.0" y="644.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="19" font-weight="600" fill="#343b49" text-anchor="start">미가입 차 운행</text>
+<text x="90.0" y="668.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">또는 1천만원 이하 벌금</text>
+<rect x="64.0" y="736.0" width="1152.0" height="50.0" rx="12" fill="#f6f7f9"/>
+<rect x="64.0" y="736.0" width="5.0" height="50.0" rx="2.5" fill="#a86a12"/>
+<text x="84.0" y="762.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#343b49" text-anchor="start">대인은 1만원 + 하루 4천원(최대 60만원), 대물은 5천원 + 하루 2천원(최대 30만원)입니다.</text>
+<line x1="64" y1="814" x2="1216" y2="814" stroke="#e2e6ec" stroke-width="1"/>
+<text x="64.0" y="836.0" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#626b7b" text-anchor="start">AutoCost Lab · 2026년 12월 기준 · 계산 예시는 가정값</text>
+</svg>
