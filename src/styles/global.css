@@ -32,6 +32,8 @@
 
   --container: 720px;
   --container-wide: 1040px;
+  /* 포스트 데스크톱 본문 칸(= 1040 컨테이너 − 좌우 패딩 36.8 − 목차 240 − 간격 48) */
+  --post-body-width: 715px;
 
   --step--1: 0.875rem;
   --step-0: 1.0625rem;
@@ -199,6 +201,14 @@ blockquote {
 
 .container--wide {
   max-width: var(--container-wide);
+}
+
+/* 넓은 컨테이너는 데스크톱(목차와 나란히 놓이는 폭)에서만 씁니다.
+ * 태블릿·모바일에서 한 줄이 너무 길어지지 않도록 이전과 같은 720px 을 유지합니다. */
+@media (max-width: 1079px) {
+  .post.container.container--wide {
+    max-width: var(--container);
+  }
 }
 
 .section {
@@ -669,7 +679,7 @@ blockquote {
 
 /* 본문 그림(인포그래픽·사진) + 캡션 */
 .post-figure {
-  /* 좁은 본문 칸에서 그림이 조금이라도 넓게 보이도록 컨테이너 여백까지 사용 */
+  /* 좁은 화면(모바일·태블릿)에서는 그림이 조금이라도 넓게 보이도록 컨테이너 여백까지 사용 */
   margin: 2.25rem -1.15rem;
 }
 
@@ -867,6 +877,18 @@ blockquote {
     grid-template-columns: minmax(0, 1fr) 240px;
     gap: 3rem;
     align-items: start;
+  }
+
+  /* 제목·리드·요약은 본문 칸과 같은 폭으로 묶어 한 줄이 지나치게 길어지지 않게 합니다. */
+  .post__title,
+  .post__lead,
+  .summary-box {
+    max-width: var(--post-body-width);
+  }
+
+  /* 본문 칸이 넓어졌으므로 그림은 칸 안에 정렬해 제목과 왼쪽 선을 맞춥니다. */
+  .post-figure {
+    margin-inline: 0;
   }
 
   .toc--sticky {
