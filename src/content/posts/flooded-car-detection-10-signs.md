@@ -39,8 +39,10 @@ faq:
 점검은 순서가 중요합니다. 실내에서 시작해 서류로 끝내면 5분이면 충분합니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/flooded-car-detection-10-signs.svg" alt="5분 점검, 이 순서로 인포그래픽 — 실내 → 엔진룸 → 트렁크 → 전기 → 서류, 계약 보류 제안 3개 이상, 전문 점검 1~2개" width="1280" height="688" loading="lazy" decoding="async" />
-  <figcaption>실내 → 엔진룸 → 트렁크 → 전기 → 서류. 의심 신호가 3개 이상이면 계약을 보류하세요.</figcaption>
+  <a href="/images/diagrams/flooded-car-detection-10-signs.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/flooded-car-detection-10-signs.svg" alt="5분 점검, 이 순서로 인포그래픽 — 실내 → 엔진룸 → 트렁크 → 전기 → 서류, 계약 보류 제안 3개 이상, 전문 점검 1~2개" width="1280" height="688" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>실내 → 엔진룸 → 트렁크 → 전기 → 서류. 의심 신호가 3개 이상이면 계약을 보류하세요. <a class="figure-zoom" href="/images/diagrams/flooded-car-detection-10-signs.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 5분 점검 순서표
@@ -50,8 +52,10 @@ faq:
 침수 흔적은 실내 바닥에서 가장 먼저 드러납니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/flood-check-carpet.jpg" alt="카펫을 들어올려 스펀지의 습기와 물자국을 확인합니다. 냄새와 얼룩도 함께 보세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>카펫을 들어올려 스펀지의 습기와 물자국을 확인합니다. 냄새와 얼룩도 함께 보세요. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/flood-check-carpet.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/flood-check-carpet.jpg" alt="카펫을 들어올려 스펀지의 습기와 물자국을 확인합니다. 냄새와 얼룩도 함께 보세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>카펫을 들어올려 스펀지의 습기와 물자국을 확인합니다. 냄새와 얼룩도 함께 보세요. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/flood-check-carpet.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 | 순서 | 위치 | 확인할 것 | 근거 |

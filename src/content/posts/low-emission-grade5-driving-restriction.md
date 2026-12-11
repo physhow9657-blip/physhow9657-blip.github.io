@@ -38,8 +38,10 @@ faq:
 기간과 시간대, 예외 차량을 먼저 확인하세요. 걸리면 하루 10만원입니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/low-emission-grade5-driving-restriction.svg" alt="제8차 계절관리제 인포그래픽 — 단속 지역 9개 시, 평일 단속 시간 06~21시, 적발 과태료 10만원" width="1280" height="716" loading="lazy" decoding="async" />
-  <figcaption>2026년 12월 1일~2027년 3월 31일, 평일 06~21시. 저감장치 부착·긴급·장애인·보훈 차량은 예외입니다.</figcaption>
+  <a href="/images/diagrams/low-emission-grade5-driving-restriction.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/low-emission-grade5-driving-restriction.svg" alt="제8차 계절관리제 인포그래픽 — 단속 지역 9개 시, 평일 단속 시간 06~21시, 적발 과태료 10만원" width="1280" height="716" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>2026년 12월 1일~2027년 3월 31일, 평일 06~21시. 저감장치 부착·긴급·장애인·보훈 차량은 예외입니다. <a class="figure-zoom" href="/images/diagrams/low-emission-grade5-driving-restriction.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 이 글의 근거와 기준일

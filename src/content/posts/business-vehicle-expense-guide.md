@@ -38,8 +38,10 @@ faq:
 규정은 순서대로 확인하면 헷갈리지 않습니다. 4단계 판단 흐름을 그림으로 정리했습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/business-vehicle-expense-guide.svg" alt="비용처리, 이 순서로 확인 인포그래픽 — 복식부기 여부 → 감가상각 → 운행기록부 → 업무전용보험, 감가상각 연 한도 800만원, 업무비율 100% 기준 1,500만원" width="1280" height="688" loading="lazy" decoding="async" />
-  <figcaption>복식부기 여부부터 업무전용보험까지 4단계. 감가상각은 5년 정액법으로 1대당 연 800만원이 한도입니다.</figcaption>
+  <a href="/images/diagrams/business-vehicle-expense-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/business-vehicle-expense-guide.svg" alt="비용처리, 이 순서로 확인 인포그래픽 — 복식부기 여부 → 감가상각 → 운행기록부 → 업무전용보험, 감가상각 연 한도 800만원, 업무비율 100% 기준 1,500만원" width="1280" height="688" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>복식부기 여부부터 업무전용보험까지 4단계. 감가상각은 5년 정액법으로 1대당 연 800만원이 한도입니다. <a class="figure-zoom" href="/images/diagrams/business-vehicle-expense-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 1단계: 규정 대상인가요?

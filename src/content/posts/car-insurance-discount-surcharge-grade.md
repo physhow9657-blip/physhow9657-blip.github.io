@@ -39,8 +39,10 @@ faq:
 등급이 오르는 과정과 사고가 끼어들 때의 할증을 나란히 봤습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-insurance-discount-surcharge-grade.svg" alt="무사고 3년, 11등급 → 14등급 인포그래픽 — 첫 가입 11등급 → 무사고 1년 → 무사고 3년 → 사고 발생, 11등급 적용률 82.8%, 14등급 적용률 62.7%" width="1280" height="688" loading="lazy" decoding="async" />
-  <figcaption>첫 가입 11등급(82.8%)에서 무사고 3년이면 14등급(62.7%)으로 내려갑니다.</figcaption>
+  <a href="/images/diagrams/car-insurance-discount-surcharge-grade.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-insurance-discount-surcharge-grade.svg" alt="무사고 3년, 11등급 → 14등급 인포그래픽 — 첫 가입 11등급 → 무사고 1년 → 무사고 3년 → 사고 발생, 11등급 적용률 82.8%, 14등급 적용률 62.7%" width="1280" height="688" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>첫 가입 11등급(82.8%)에서 무사고 3년이면 14등급(62.7%)으로 내려갑니다. <a class="figure-zoom" href="/images/diagrams/car-insurance-discount-surcharge-grade.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 할인할증 등급 제도란

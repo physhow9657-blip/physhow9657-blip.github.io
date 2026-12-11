@@ -36,8 +36,10 @@ faq:
 금리와 기간을 바꿔가며 총이자가 어떻게 달라지는지 표로 묶었습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/used-car-installment-interest-calc.svg" alt="2,000만원, 총이자는 인포그래픽 — 조건·총이자, 금리 8%→18% 약 2.4배, 36→60개월 약 1.7배" width="1280" height="716" loading="lazy" decoding="async" />
-  <figcaption>2,000만원 원리금균등 가정. 연 8%·36개월 256만원, 연 18%면 603만원까지 늘어납니다.</figcaption>
+  <a href="/images/diagrams/used-car-installment-interest-calc.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/used-car-installment-interest-calc.svg" alt="2,000만원, 총이자는 인포그래픽 — 조건·총이자, 금리 8%→18% 약 2.4배, 36→60개월 약 1.7배" width="1280" height="716" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>2,000만원 원리금균등 가정. 연 8%·36개월 256만원, 연 18%면 603만원까지 늘어납니다. <a class="figure-zoom" href="/images/diagrams/used-car-installment-interest-calc.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 월 납입금 계산식

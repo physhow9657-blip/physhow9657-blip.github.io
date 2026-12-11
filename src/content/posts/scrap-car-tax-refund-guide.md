@@ -35,8 +35,10 @@ faq:
 연납한 차를 폐차하면 남은 기간만큼 돌려받습니다. 하루 단위로 계산합니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/scrap-car-tax-refund-guide.svg" alt="말소일까지 일할 계산 인포그래픽 — 사용 273일분 / 환급 92일분, 9월 30일 말소 시 환급 130,930원, 환급 청구권 소멸 5년" width="1280" height="630" loading="lazy" decoding="async" />
-  <figcaption>9월 30일 말소 가정. 1년 중 92일분 약 130,930원이 환급 대상입니다(연납 공제 전).</figcaption>
+  <a href="/images/diagrams/scrap-car-tax-refund-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/scrap-car-tax-refund-guide.svg" alt="말소일까지 일할 계산 인포그래픽 — 사용 273일분 / 환급 92일분, 9월 30일 말소 시 환급 130,930원, 환급 청구권 소멸 5년" width="1280" height="630" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>9월 30일 말소 가정. 1년 중 92일분 약 130,930원이 환급 대상입니다(연납 공제 전). <a class="figure-zoom" href="/images/diagrams/scrap-car-tax-refund-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 폐차(말소) 때 자동차세는 어떻게 되나

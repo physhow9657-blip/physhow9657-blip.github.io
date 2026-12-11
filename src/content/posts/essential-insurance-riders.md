@@ -37,8 +37,10 @@ faq:
 특약은 이름보다 보장 내용이 중요합니다. 세 가지만 먼저 챙기면 됩니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/essential-insurance-riders.svg" alt="꼭 필요한 특약 3종 인포그래픽 — 특약·보장 내용·확인할 점, 자기신체사고·자동차상해 2택 1, 보상 한도·조건 약관" width="1280" height="716" loading="lazy" decoding="async" />
-  <figcaption>무보험차상해·자기신체사고(또는 자동차상해)·긴급출동. 자기신체사고와 자동차상해는 보통 하나만 가입합니다.</figcaption>
+  <a href="/images/diagrams/essential-insurance-riders.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/essential-insurance-riders.svg" alt="꼭 필요한 특약 3종 인포그래픽 — 특약·보장 내용·확인할 점, 자기신체사고·자동차상해 2택 1, 보상 한도·조건 약관" width="1280" height="716" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>무보험차상해·자기신체사고(또는 자동차상해)·긴급출동. 자기신체사고와 자동차상해는 보통 하나만 가입합니다. <a class="figure-zoom" href="/images/diagrams/essential-insurance-riders.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 자동차보험 담보 전체 구조

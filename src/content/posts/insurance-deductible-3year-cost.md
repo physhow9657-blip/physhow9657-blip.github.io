@@ -36,8 +36,10 @@ faq:
 자기부담금을 올려 아낀 보험료가 사고 한 번에 날아갈 수 있습니다. 3년으로 계산했습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/insurance-deductible-3year-cost.svg" alt="20만원 vs 50만원, 3년 손익 인포그래픽 — 자기부담금 20만원 / 자기부담금 50만원, 연 6만원 절감 → 3년 18만원, 연 10만원 절감 → 3년 30만원" width="1280" height="932" loading="lazy" decoding="async" />
-  <figcaption>20만원과 50만원의 차이는 사고 1회당 30만원. 연 절감액이 6만원이면 3년을 모아도 18만원입니다.</figcaption>
+  <a href="/images/diagrams/insurance-deductible-3year-cost.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/insurance-deductible-3year-cost.svg" alt="20만원 vs 50만원, 3년 손익 인포그래픽 — 자기부담금 20만원 / 자기부담금 50만원, 연 6만원 절감 → 3년 18만원, 연 10만원 절감 → 3년 30만원" width="1280" height="932" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>20만원과 50만원의 차이는 사고 1회당 30만원. 연 절감액이 6만원이면 3년을 모아도 18만원입니다. <a class="figure-zoom" href="/images/diagrams/insurance-deductible-3year-cost.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 자기부담금 구조부터

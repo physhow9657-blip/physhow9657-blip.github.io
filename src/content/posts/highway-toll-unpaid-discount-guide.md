@@ -39,8 +39,10 @@ faq:
 미납이 부가통행료로 바뀌면 금액이 10배가 됩니다. 감면 조건도 함께 정리했습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/highway-toll-unpaid-discount-guide.svg" alt="기한 넘기면 10배 인포그래픽 — 기한 내 1,000원 / 부가통행료 포함 10,000원, 경차 (조건 충족) 50%, 전기·수소차 2026년 30%" width="1280" height="918" loading="lazy" decoding="async" />
-  <figcaption>통행료 1,000원을 기한 뒤에 내면 부가통행료를 포함해 10,000원이 됩니다.</figcaption>
+  <a href="/images/diagrams/highway-toll-unpaid-discount-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/highway-toll-unpaid-discount-guide.svg" alt="기한 넘기면 10배 인포그래픽 — 기한 내 1,000원 / 부가통행료 포함 10,000원, 경차 (조건 충족) 50%, 전기·수소차 2026년 30%" width="1280" height="918" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>통행료 1,000원을 기한 뒤에 내면 부가통행료를 포함해 10,000원이 됩니다. <a class="figure-zoom" href="/images/diagrams/highway-toll-unpaid-discount-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 미납 통행료는 어디서 조회·납부하나

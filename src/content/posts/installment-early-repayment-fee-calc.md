@@ -37,8 +37,10 @@ faq:
 일찍 갚으면 이자는 아끼지만 수수료가 붙습니다. 순이익으로 비교했습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/installment-early-repayment-fee-calc.svg" alt="12개월 차 전액 상환 손익 인포그래픽 — 항목·금액, 12개월 차 남은 원금 1,386만원, 수수료율 손익분기 8.5%" width="1280" height="716" loading="lazy" decoding="async" />
-  <figcaption>12개월 차 전액 상환 가정. 남은 이자 118만원에서 수수료 14만~28만원을 빼면 91만~105만원이 남습니다.</figcaption>
+  <a href="/images/diagrams/installment-early-repayment-fee-calc.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/installment-early-repayment-fee-calc.svg" alt="12개월 차 전액 상환 손익 인포그래픽 — 항목·금액, 12개월 차 남은 원금 1,386만원, 수수료율 손익분기 8.5%" width="1280" height="716" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>12개월 차 전액 상환 가정. 남은 이자 118만원에서 수수료 14만~28만원을 빼면 91만~105만원이 남습니다. <a class="figure-zoom" href="/images/diagrams/installment-early-repayment-fee-calc.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 중도상환수수료는 어떤 원칙으로 붙나

@@ -36,8 +36,10 @@ faq:
 검사 주기와 과태료를 차종별로 정리했습니다. 첫 검사 시점이 가장 헷갈립니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/vehicle-periodic-inspection-guide.svg" alt="주기와 과태료 인포그래픽 — 비사업용 승용 (신차 첫 검사) 5년, 비사업용 승용 (이후) 2년, 사업용 승용 (이후) 1년" width="1280" height="986" loading="lazy" decoding="async" />
-  <figcaption>비사업용 승용은 5년 뒤 첫 검사, 이후 2년마다. 기간을 넘기면 4만원부터 최대 60만원까지 늘어납니다.</figcaption>
+  <a href="/images/diagrams/vehicle-periodic-inspection-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/vehicle-periodic-inspection-guide.svg" alt="주기와 과태료 인포그래픽 — 비사업용 승용 (신차 첫 검사) 5년, 비사업용 승용 (이후) 2년, 사업용 승용 (이후) 1년" width="1280" height="986" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>비사업용 승용은 5년 뒤 첫 검사, 이후 2년마다. 기간을 넘기면 4만원부터 최대 60만원까지 늘어납니다. <a class="figure-zoom" href="/images/diagrams/vehicle-periodic-inspection-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 이 글의 근거
@@ -106,8 +108,10 @@ faq:
 정기검사는 하부와 등화까지 봅니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/car-lift-inspection.jpg" alt="리프트에 올린 차량의 하부 점검. 검사 전에 미리 확인하면 재검사 위험을 줄일 수 있습니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>리프트에 올린 차량의 하부 점검. 검사 전에 미리 확인하면 재검사 위험을 줄일 수 있습니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/car-lift-inspection.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/car-lift-inspection.jpg" alt="리프트에 올린 차량의 하부 점검. 검사 전에 미리 확인하면 재검사 위험을 줄일 수 있습니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>리프트에 올린 차량의 하부 점검. 검사 전에 미리 확인하면 재검사 위험을 줄일 수 있습니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/car-lift-inspection.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 | 구분 | 확인 내용 | 대비할 점 |

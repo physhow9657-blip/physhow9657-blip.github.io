@@ -42,8 +42,10 @@ faq:
 차종만 넣으면 취득세율이 바로 나옵니다. 이전등록 비용에서 무엇이 큰 비중을 차지하는지부터 보세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/2026-used-car-registration-tax-guide.svg" alt="중고차 이전등록, 비용은 어디서 나오나 인포그래픽 — 승용차 7%, 승합·화물차 5%, 경형 승용차 4%" width="1280" height="1066" loading="lazy" decoding="async" />
-  <figcaption>차종별 취득세율과 이전등록 비용의 구조. 비영업용 승용 7%가 기준이고 경형만 4%입니다.</figcaption>
+  <a href="/images/diagrams/2026-used-car-registration-tax-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/2026-used-car-registration-tax-guide.svg" alt="중고차 이전등록, 비용은 어디서 나오나 인포그래픽 — 승용차 7%, 승합·화물차 5%, 경형 승용차 4%" width="1280" height="1066" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>차종별 취득세율과 이전등록 비용의 구조. 비영업용 승용 7%가 기준이고 경형만 4%입니다. <a class="figure-zoom" href="/images/diagrams/2026-used-car-registration-tax-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 취득세: 세율은 차종으로 결정됩니다

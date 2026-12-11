@@ -36,8 +36,10 @@ faq:
 홈 깊이만 보지 말고 제조일도 함께 보세요. 두 기준을 한 장에 정리했습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/used-car-tire-replacement-guide.svg" alt="홈 깊이와 제조일, 두 기준 인포그래픽 — 4mm 이상 여유 있음, 3mm 안팎 교체 검토, 2mm 조속 교체" width="1280" height="978" loading="lazy" decoding="async" />
-  <figcaption>1.6mm는 마모 한계, 3mm는 권장 교체선. 제조 후 6년이 지나면 사용하지 않아도 교체를 권장합니다.</figcaption>
+  <a href="/images/diagrams/used-car-tire-replacement-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/used-car-tire-replacement-guide.svg" alt="홈 깊이와 제조일, 두 기준 인포그래픽 — 4mm 이상 여유 있음, 3mm 안팎 교체 검토, 2mm 조속 교체" width="1280" height="978" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>1.6mm는 마모 한계, 3mm는 권장 교체선. 제조 후 6년이 지나면 사용하지 않아도 교체를 권장합니다. <a class="figure-zoom" href="/images/diagrams/used-car-tire-replacement-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 1. 홈 깊이: 1.6mm는 최저선, 3mm는 권장선
@@ -47,8 +49,10 @@ faq:
 홈 깊이는 가장 얕은 부분을 기준으로 재야 합니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/tire-tread.jpg" alt="트레드 게이지로 홈 깊이를 확인하는 모습. 3mm 안팎이면 교체를 검토하세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>트레드 게이지로 홈 깊이를 확인하는 모습. 3mm 안팎이면 교체를 검토하세요. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/tire-tread.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/tire-tread.jpg" alt="트레드 게이지로 홈 깊이를 확인하는 모습. 3mm 안팎이면 교체를 검토하세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>트레드 게이지로 홈 깊이를 확인하는 모습. 3mm 안팎이면 교체를 검토하세요. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/tire-tread.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 | 홈 깊이 | 의미 | 할 일 |

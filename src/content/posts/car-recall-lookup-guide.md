@@ -38,8 +38,10 @@ faq:
 조회에서 무상수리까지 네 단계입니다. 중고차라면 계약 전에 이 순서를 한 번 돌려보세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-recall-lookup-guide.svg" alt="리콜 확인에서 무상수리까지 인포그래픽 — 리콜센터 조회 → 리콜알리미 신청 → 대상·조치 확인 → 지정 정비소, 리콜 시정 비용 무상, 리콜알리미 SMS" width="1280" height="688" loading="lazy" decoding="async" />
-  <figcaption>리콜 조회와 무상수리 절차. 리콜알리미를 신청하면 리콜이 생겼을 때 문자로 안내받습니다.</figcaption>
+  <a href="/images/diagrams/car-recall-lookup-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-recall-lookup-guide.svg" alt="리콜 확인에서 무상수리까지 인포그래픽 — 리콜센터 조회 → 리콜알리미 신청 → 대상·조치 확인 → 지정 정비소, 리콜 시정 비용 무상, 리콜알리미 SMS" width="1280" height="688" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>리콜 조회와 무상수리 절차. 리콜알리미를 신청하면 리콜이 생겼을 때 문자로 안내받습니다. <a class="figure-zoom" href="/images/diagrams/car-recall-lookup-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 이 글의 근거
@@ -133,8 +135,10 @@ faq:
 계기판 경고등은 결함이 드러나는 첫 신호입니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/car-dashboard.jpg" alt="경고등이 들어오면 결함 내용을 먼저 확인하고, 리콜 대상인지 리콜센터에서 조회하세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>경고등이 들어오면 결함 내용을 먼저 확인하고, 리콜 대상인지 리콜센터에서 조회하세요. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/car-dashboard.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/car-dashboard.jpg" alt="경고등이 들어오면 결함 내용을 먼저 확인하고, 리콜 대상인지 리콜센터에서 조회하세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>경고등이 들어오면 결함 내용을 먼저 확인하고, 리콜 대상인지 리콜센터에서 조회하세요. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/car-dashboard.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 신고할 때 도움이 되는 자료는 다음과 같습니다.

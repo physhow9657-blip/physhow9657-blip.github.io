@@ -39,8 +39,10 @@ faq:
 투과율은 숫자가 작을수록 진한 필름입니다. 앞면과 운전석 옆면 기준이 다릅니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-window-tint-regulation-guide.svg" alt="투과율 70% · 40% 기준 인포그래픽 — 앞면 창유리 70% 이상, 운전석 좌우 옆면 40% 이상, 투과율 40% = 빛의 40%가 들어온다는 뜻" width="1280" height="854" loading="lazy" decoding="async" />
-  <figcaption>앞면 70% 이상, 운전석 좌우 40% 이상. 이보다 낮은 필름은 기준 미달입니다.</figcaption>
+  <a href="/images/diagrams/car-window-tint-regulation-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-window-tint-regulation-guide.svg" alt="투과율 70% · 40% 기준 인포그래픽 — 앞면 창유리 70% 이상, 운전석 좌우 옆면 40% 이상, 투과율 40% = 빛의 40%가 들어온다는 뜻" width="1280" height="854" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>앞면 70% 이상, 운전석 좌우 40% 이상. 이보다 낮은 필름은 기준 미달입니다. <a class="figure-zoom" href="/images/diagrams/car-window-tint-regulation-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 투과율이란 — 숫자가 작을수록 진하다
@@ -50,8 +52,10 @@ faq:
 시공이 끝나면 투과율을 측정해 기준을 넘는지 확인하세요.
 
 <figure class="post-figure">
-  <img src="/images/photos/tint-film-window.jpg" alt="썬팅 필름을 부착하는 모습. 수치가 낮을수록 어둡고 단속 대상이 됩니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>썬팅 필름을 부착하는 모습. 수치가 낮을수록 어둡고 단속 대상이 됩니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/tint-film-window.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/tint-film-window.jpg" alt="썬팅 필름을 부착하는 모습. 수치가 낮을수록 어둡고 단속 대상이 됩니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>썬팅 필름을 부착하는 모습. 수치가 낮을수록 어둡고 단속 대상이 됩니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/tint-film-window.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 - 투과율 70%: 빛의 70%가 들어옵니다. 비교적 밝습니다.

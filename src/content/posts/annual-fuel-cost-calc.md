@@ -36,8 +36,10 @@ faq:
 공식은 한 줄입니다. 아래 그림은 연비만 바꿨을 때 연간 주유비가 얼마나 벌어지는지 비교한 것입니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/annual-fuel-cost-calc.svg" alt="연간 주유비, 세 숫자면 끝 인포그래픽 — 연간 주유비 = 연 주행거리 ÷ 연비 × 리터당 가격, 연비 10km/L 약 255만원, 연비 11km/L 약 232만원" width="1280" height="1040" loading="lazy" decoding="async" />
-  <figcaption>연 1만 5,000km·리터당 1,700원 가정. 연비 10km/L와 12km/L의 연간 차이는 약 43만원입니다.</figcaption>
+  <a href="/images/diagrams/annual-fuel-cost-calc.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/annual-fuel-cost-calc.svg" alt="연간 주유비, 세 숫자면 끝 인포그래픽 — 연간 주유비 = 연 주행거리 ÷ 연비 × 리터당 가격, 연비 10km/L 약 255만원, 연비 11km/L 약 232만원" width="1280" height="1040" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>연 1만 5,000km·리터당 1,700원 가정. 연비 10km/L와 12km/L의 연간 차이는 약 43만원입니다. <a class="figure-zoom" href="/images/diagrams/annual-fuel-cost-calc.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 계산식과 단위
@@ -90,8 +92,10 @@ faq:
 주유할 때마다 금액과 주행거리를 같이 적어두면 공식 연비 대신 내 실연비로 계산할 수 있습니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/fuel-pump.jpg" alt="주유할 때마다 금액과 주행거리를 기록하면 연간 주유비 계산이 정확해집니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>주유할 때마다 금액과 주행거리를 기록하면 연간 주유비 계산이 정확해집니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/fuel-pump.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/fuel-pump.jpg" alt="주유할 때마다 금액과 주행거리를 기록하면 연간 주유비 계산이 정확해집니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>주유할 때마다 금액과 주행거리를 기록하면 연간 주유비 계산이 정확해집니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/fuel-pump.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 - **계기판 평균연비**: 리셋 시점에 따라 값이 달라집니다. 장거리 1회 값보다 누적 값이 낫습니다.

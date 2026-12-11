@@ -36,8 +36,10 @@ faq:
 충전 방식에 따라서도 연료비가 달라집니다. 세 경우를 같은 주행거리로 비교했습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/ev-vs-gasoline-annual-fuel-cost.svg" alt="연 1만 2,000km, 얼마 차이? 인포그래픽 — 휘발유차 약 185만원, 전기차 · 초급속 충전 약 94만원, 전기차 · 공공 완속 약 71만원" width="1280" height="750" loading="lazy" decoding="async" />
-  <figcaption>연 12,000km 가정. 휘발유 185만원, 전기 초급속 94만원, 공공 완속 71만원입니다.</figcaption>
+  <a href="/images/diagrams/ev-vs-gasoline-annual-fuel-cost.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/ev-vs-gasoline-annual-fuel-cost.svg" alt="연 1만 2,000km, 얼마 차이? 인포그래픽 — 휘발유차 약 185만원, 전기차 · 초급속 충전 약 94만원, 전기차 · 공공 완속 약 71만원" width="1280" height="750" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>연 12,000km 가정. 휘발유 185만원, 전기 초급속 94만원, 공공 완속 71만원입니다. <a class="figure-zoom" href="/images/diagrams/ev-vs-gasoline-annual-fuel-cost.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 1년 연료비 계산 공식
@@ -66,8 +68,10 @@ faq:
 전기차는 어디서 충전하느냐로 연료비가 갈립니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/ev-charging.jpg" alt="공공 충전기에서 충전 중인 전기차. 완속과 초급속 요금 차이로 연간 23만원 이상 벌어집니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>공공 충전기에서 충전 중인 전기차. 완속과 초급속 요금 차이로 연간 23만원 이상 벌어집니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/ev-charging.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/ev-charging.jpg" alt="공공 충전기에서 충전 중인 전기차. 완속과 초급속 요금 차이로 연간 23만원 이상 벌어집니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>공공 충전기에서 충전 중인 전기차. 완속과 초급속 요금 차이로 연간 23만원 이상 벌어집니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/ev-charging.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 휘발유 가격은 매일 바뀝니다. 충전요금은 기후에너지환경부가 설치·운영하는 공공 충전기, 또는 기후에너지환경부 회원카드로 결제하는 민간 충전기에 적용됩니다(정책브리핑, 2026년 7월 1일). 그 밖의 민간 충전 요금은 사업자별로 다릅니다. 계산에는 가장 싼 구간(완속)과 가장 비싼 구간(초급속)만 넣었습니다.

@@ -35,8 +35,10 @@ faq:
 기한이 지나면 범칙금이 하루 단위로 늘어납니다. 기한과 서류를 먼저 확인하세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-title-transfer-guide.svg" alt="기한과 서류, 한 장으로 인포그래픽 — 매매 15일, 증여 20일, 상속 6개월" width="1280" height="970" loading="lazy" decoding="async" />
-  <figcaption>매매 15일·증여 20일·상속 6개월. 개인 간 거래는 양도증명서와 인감증명서가 핵심입니다.</figcaption>
+  <a href="/images/diagrams/car-title-transfer-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-title-transfer-guide.svg" alt="기한과 서류, 한 장으로 인포그래픽 — 매매 15일, 증여 20일, 상속 6개월" width="1280" height="970" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>매매 15일·증여 20일·상속 6개월. 개인 간 거래는 양도증명서와 인감증명서가 핵심입니다. <a class="figure-zoom" href="/images/diagrams/car-title-transfer-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 이전등록 기한 정리
@@ -59,8 +61,10 @@ faq:
 서류를 미리 준비하면 15일 기한을 지키기 쉽습니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/registration-docs.jpg" alt="양도증명서와 인감증명서 등 이전등록 서류. 매매업자 거래는 서식이 다릅니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>양도증명서와 인감증명서 등 이전등록 서류. 매매업자 거래는 서식이 다릅니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/registration-docs.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/registration-docs.jpg" alt="양도증명서와 인감증명서 등 이전등록 서류. 매매업자 거래는 서식이 다릅니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>양도증명서와 인감증명서 등 이전등록 서류. 매매업자 거래는 서식이 다릅니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/registration-docs.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 | 서류 | 내용 |

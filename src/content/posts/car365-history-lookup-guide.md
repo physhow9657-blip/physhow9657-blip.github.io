@@ -38,8 +38,10 @@ faq:
 한 곳에서 다 보이지 않습니다. 두 사이트가 무엇을 보여주는지 나눠 봤습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car365-history-lookup-guide.svg" alt="자동차365 vs 카히스토리 인포그래픽 — 조회 항목·자동차365·카히스토리, 카히스토리 건당 이용료 2,200원, 병행 조회 2곳" width="1280" height="808" loading="lazy" decoding="async" />
-  <figcaption>정비·압류는 자동차365, 보험사고·소유자 변경은 카히스토리. 보험 처리 안 된 사고는 둘 다 나오지 않습니다.</figcaption>
+  <a href="/images/diagrams/car365-history-lookup-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car365-history-lookup-guide.svg" alt="자동차365 vs 카히스토리 인포그래픽 — 조회 항목·자동차365·카히스토리, 카히스토리 건당 이용료 2,200원, 병행 조회 2곳" width="1280" height="808" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>정비·압류는 자동차365, 보험사고·소유자 변경은 카히스토리. 보험 처리 안 된 사고는 둘 다 나오지 않습니다. <a class="figure-zoom" href="/images/diagrams/car365-history-lookup-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 두 사이트는 정보의 출처가 다릅니다

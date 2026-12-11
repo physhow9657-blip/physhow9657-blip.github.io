@@ -39,8 +39,10 @@ faq:
 대인과 대물이 따로 부과됩니다. 둘 다 빠졌을 때의 상한을 보세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/mandatory-car-insurance-penalty-guide.svg" alt="대인 60만 + 대물 30만 인포그래픽 — 대인 최대 60만원 / 대물 최대 30만원, 미가입 기간·과태료 합계(가정), 미가입 차 운행 1년 이하 징역" width="1280" height="850" loading="lazy" decoding="async" />
-  <figcaption>대인 최대 60만원 + 대물 최대 30만원. 158일이 지나면 상한 90만원에 도달합니다.</figcaption>
+  <a href="/images/diagrams/mandatory-car-insurance-penalty-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/mandatory-car-insurance-penalty-guide.svg" alt="대인 60만 + 대물 30만 인포그래픽 — 대인 최대 60만원 / 대물 최대 30만원, 미가입 기간·과태료 합계(가정), 미가입 차 운행 1년 이하 징역" width="1280" height="850" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>대인 최대 60만원 + 대물 최대 30만원. 158일이 지나면 상한 90만원에 도달합니다. <a class="figure-zoom" href="/images/diagrams/mandatory-car-insurance-penalty-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 의무보험이란 — 법이 정한 두 가지 보험

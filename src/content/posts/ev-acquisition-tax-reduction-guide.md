@@ -36,8 +36,10 @@ faq:
 2026년과 2027년의 한도가 다릅니다. 계약 시점에 따라 계산이 달라지니 숫자를 확인하세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/ev-acquisition-tax-reduction-guide.svg" alt="140만원 한도, 2026년까지 인포그래픽 — 전기차 · 2026년 140만원, 전기차 · 2027년 정부안 70만원, 하이브리드 (2024년 종료) 40만원" width="1280" height="750" loading="lazy" decoding="async" />
-  <figcaption>2026년 전기차 140만원, 2027년 정부안 70만원. 2,000만원 이하 차량은 현행 기준 취득세가 0원입니다.</figcaption>
+  <a href="/images/diagrams/ev-acquisition-tax-reduction-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/ev-acquisition-tax-reduction-guide.svg" alt="140만원 한도, 2026년까지 인포그래픽 — 전기차 · 2026년 140만원, 전기차 · 2027년 정부안 70만원, 하이브리드 (2024년 종료) 40만원" width="1280" height="750" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>2026년 전기차 140만원, 2027년 정부안 70만원. 2,000만원 이하 차량은 현행 기준 취득세가 0원입니다. <a class="figure-zoom" href="/images/diagrams/ev-acquisition-tax-reduction-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 확정된 것과 아직 안(案)인 것

@@ -36,8 +36,10 @@ faq:
 잔존가치에 따라 3년 뒤 손실이 얼마나 달라지는지 한눈에 보이도록 묶었습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-depreciation-3year-calc.svg" alt="3년 감가와 월 비용 인포그래픽 — 잔존가치 65% 1,400만원 (39만), 잔존가치 60% 1,600만원 (44만), 잔존가치 55% 1,800만원 (50만)" width="1280" height="874" loading="lazy" decoding="async" />
-  <figcaption>4,000만원 차량 가정. 잔존가치가 5%p 낮아질 때마다 3년 감가가 200만원씩 커집니다.</figcaption>
+  <a href="/images/diagrams/car-depreciation-3year-calc.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-depreciation-3year-calc.svg" alt="3년 감가와 월 비용 인포그래픽 — 잔존가치 65% 1,400만원 (39만), 잔존가치 60% 1,600만원 (44만), 잔존가치 55% 1,800만원 (50만)" width="1280" height="874" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>4,000만원 차량 가정. 잔존가치가 5%p 낮아질 때마다 3년 감가가 200만원씩 커집니다. <a class="figure-zoom" href="/images/diagrams/car-depreciation-3year-calc.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 계산식
@@ -115,8 +117,10 @@ faq:
 3년 뒤 얼마에 팔 수 있는지가 감가의 절반을 결정합니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/used-car-lot.jpg" alt="중고차 매매단지의 차량들. 같은 차라도 잔존가치에 따라 3년 비용이 크게 달라집니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>중고차 매매단지의 차량들. 같은 차라도 잔존가치에 따라 3년 비용이 크게 달라집니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/used-car-lot.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/used-car-lot.jpg" alt="중고차 매매단지의 차량들. 같은 차라도 잔존가치에 따라 3년 비용이 크게 달라집니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>중고차 매매단지의 차량들. 같은 차라도 잔존가치에 따라 3년 비용이 크게 달라집니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/used-car-lot.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 렌트·리스와 비교할 때

@@ -39,8 +39,10 @@ faq:
 사고 유형만으로 기본 비율을 먼저 가늠할 수 있습니다. 다만 기본값은 출발점일 뿐입니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-accident-fault-ratio-guide.svg" alt="사고 유형별 기본 과실비율 인포그래픽 — 사고 유형·기본 과실·메모, 대물 배상액 = 내 손해액 × 상대 과실비율, 후행 직진 vs 진로변경 30 : 70" width="1280" height="898" loading="lazy" decoding="async" />
-  <figcaption>대표 사고 유형의 기본 과실비율. 후행 직진 대 선행 진로변경은 30:70이 출발점입니다.</figcaption>
+  <a href="/images/diagrams/car-accident-fault-ratio-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-accident-fault-ratio-guide.svg" alt="사고 유형별 기본 과실비율 인포그래픽 — 사고 유형·기본 과실·메모, 대물 배상액 = 내 손해액 × 상대 과실비율, 후행 직진 vs 진로변경 30 : 70" width="1280" height="898" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>대표 사고 유형의 기본 과실비율. 후행 직진 대 선행 진로변경은 30:70이 출발점입니다. <a class="figure-zoom" href="/images/diagrams/car-accident-fault-ratio-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 과실비율은 어디서 나오나 — 법 근거와 인정기준
@@ -60,8 +62,10 @@ faq:
 비율을 따지기 전에 어떤 유형의 사고인지부터 정해야 합니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/accident-road.jpg" alt="추돌 사고 현장. 유형이 정해지면 그 유형의 기본 과실비율에서 계산을 시작합니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>추돌 사고 현장. 유형이 정해지면 그 유형의 기본 과실비율에서 계산을 시작합니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/accident-road.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/accident-road.jpg" alt="추돌 사고 현장. 유형이 정해지면 그 유형의 기본 과실비율에서 계산을 시작합니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>추돌 사고 현장. 유형이 정해지면 그 유형의 기본 과실비율에서 계산을 시작합니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/accident-road.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 | 사고 유형(요약) | 기본 과실비율 | 근거 |

@@ -37,8 +37,10 @@ faq:
 할부와 현금은 3년 뒤 남는 돈으로 비교해야 합니다. 두 경우를 같은 기간으로 놓았습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-installment-vs-cash-opportunity-cost.svg" alt="3년 총비용으로 비교 인포그래픽 — 할부 (3,000만원·36개월·연 8%) / 현금 일시불, 할부가 유리한 조건: 운용수익률 > 할부 금리, 36개월 총이자 384만원" width="1280" height="882" loading="lazy" decoding="async" />
-  <figcaption>3,000만원·36개월·연 8% 할부와 연 5% 운용을 비교한 가정. 금리와 수익률이 같으면 차액은 0원입니다.</figcaption>
+  <a href="/images/diagrams/car-installment-vs-cash-opportunity-cost.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-installment-vs-cash-opportunity-cost.svg" alt="3년 총비용으로 비교 인포그래픽 — 할부 (3,000만원·36개월·연 8%) / 현금 일시불, 할부가 유리한 조건: 운용수익률 > 할부 금리, 36개월 총이자 384만원" width="1280" height="882" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>3,000만원·36개월·연 8% 할부와 연 5% 운용을 비교한 가정. 금리와 수익률이 같으면 차액은 0원입니다. <a class="figure-zoom" href="/images/diagrams/car-installment-vs-cash-opportunity-cost.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 계산 조건과 방법

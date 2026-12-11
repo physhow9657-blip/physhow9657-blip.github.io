@@ -38,8 +38,10 @@ faq:
 가족특약에 들어가는 사람과 빠지는 사람을 나란히 놓았습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/driver-scope-age-rider-guide.svg" alt="가족 특약에 누가 들어가나 인포그래픽 — 포함되는 가족 / 포함되지 않음, 임시운전자 특약 가입 전날까지, 범위 밖 운전 사고 보상 불가" width="1280" height="754" loading="lazy" decoding="async" />
-  <figcaption>부모·배우자·자녀·며느리·사위는 포함, 형제자매는 제외됩니다.</figcaption>
+  <a href="/images/diagrams/driver-scope-age-rider-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/driver-scope-age-rider-guide.svg" alt="가족 특약에 누가 들어가나 인포그래픽 — 포함되는 가족 / 포함되지 않음, 임시운전자 특약 가입 전날까지, 범위 밖 운전 사고 보상 불가" width="1280" height="754" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>부모·배우자·자녀·며느리·사위는 포함, 형제자매는 제외됩니다. <a class="figure-zoom" href="/images/diagrams/driver-scope-age-rider-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 운전자 범위 4단계와 연령 한정 — 구조부터

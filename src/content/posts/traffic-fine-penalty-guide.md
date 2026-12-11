@@ -39,8 +39,10 @@ faq:
 같은 신호위반도 현장 단속과 무인 단속의 금액·벌점이 다릅니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/traffic-fine-penalty-guide.svg" alt="같은 위반, 다른 금액 인포그래픽 — 위반·현장 단속·무인 단속, 미납 시 가산 20%, 과태료 감경 최대 20%" width="1280" height="762" loading="lazy" decoding="async" />
-  <figcaption>신호위반은 현장 6만원+벌점 15점, 무인 7만원. 주정차는 4만원, 2시간 이상이면 5만원입니다.</figcaption>
+  <a href="/images/diagrams/traffic-fine-penalty-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/traffic-fine-penalty-guide.svg" alt="같은 위반, 다른 금액 인포그래픽 — 위반·현장 단속·무인 단속, 미납 시 가산 20%, 과태료 감경 최대 20%" width="1280" height="762" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>신호위반은 현장 6만원+벌점 15점, 무인 7만원. 주정차는 4만원, 2시간 이상이면 5만원입니다. <a class="figure-zoom" href="/images/diagrams/traffic-fine-penalty-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 범칙금·과태료·벌점, 세 가지는 다릅니다

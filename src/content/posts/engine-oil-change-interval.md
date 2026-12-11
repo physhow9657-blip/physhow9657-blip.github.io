@@ -34,8 +34,10 @@ faq:
 같은 차라도 조건에 따라 교환 주기가 절반으로 줄어듭니다. 비용 차이도 함께 봤습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/engine-oil-change-interval.svg" alt="1만km vs 1만5천km 인포그래픽 — 일반 조건 / 가혹 조건, 1만km 주기 연 9.6만원, 1만5천km 주기 연 8만원" width="1280" height="908" loading="lazy" decoding="async" />
-  <figcaption>일반 15,000km·12개월, 가혹 7,500km·6개월. 연 12,000km 기준 연간 비용 차이는 약 1만 6천원입니다.</figcaption>
+  <a href="/images/diagrams/engine-oil-change-interval.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/engine-oil-change-interval.svg" alt="1만km vs 1만5천km 인포그래픽 — 일반 조건 / 가혹 조건, 1만km 주기 연 9.6만원, 1만5천km 주기 연 8만원" width="1280" height="908" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>일반 15,000km·12개월, 가혹 7,500km·6개월. 연 12,000km 기준 연간 비용 차이는 약 1만 6천원입니다. <a class="figure-zoom" href="/images/diagrams/engine-oil-change-interval.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 매뉴얼에는 실제로 뭐라고 적혀 있나
@@ -45,8 +47,10 @@ faq:
 오일 상태는 딥스틱으로 직접 확인할 수 있습니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/engine-oil-dipstick.jpg" alt="딥스틱 끝의 오일 색과 양으로 교환 시기를 가늠합니다. 매뉴얼 주기와 함께 보세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>딥스틱 끝의 오일 색과 양으로 교환 시기를 가늠합니다. 매뉴얼 주기와 함께 보세요. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/engine-oil-dipstick.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/engine-oil-dipstick.jpg" alt="딥스틱 끝의 오일 색과 양으로 교환 시기를 가늠합니다. 매뉴얼 주기와 함께 보세요. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>딥스틱 끝의 오일 색과 양으로 교환 시기를 가늠합니다. 매뉴얼 주기와 함께 보세요. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/engine-oil-dipstick.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 | 출처 | 일반 조건 | 가혹 조건 |

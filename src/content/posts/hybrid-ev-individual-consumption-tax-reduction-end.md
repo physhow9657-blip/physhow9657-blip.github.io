@@ -37,8 +37,10 @@ faq:
 감면은 계약일이 아니라 반출일로 판단합니다. 연말 계약 전에 이 흐름을 확인하세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/hybrid-ev-individual-consumption-tax-reduction-end.svg" alt="2026년 12월 31일, 반출 기준 인포그래픽 — 계약 → 반출 → 감면 적용 → 2027년 반출, 개별소비세 70만원, 교육세 21만원" width="1280" height="942" loading="lazy" decoding="async" />
-  <figcaption>2026년 12월 31일까지 반출분만 감면. 개소세 70만원이 빠지면 교육세·부가세까지 약 100만원이 달라집니다.</figcaption>
+  <a href="/images/diagrams/hybrid-ev-individual-consumption-tax-reduction-end.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/hybrid-ev-individual-consumption-tax-reduction-end.svg" alt="2026년 12월 31일, 반출 기준 인포그래픽 — 계약 → 반출 → 감면 적용 → 2027년 반출, 개별소비세 70만원, 교육세 21만원" width="1280" height="942" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>2026년 12월 31일까지 반출분만 감면. 개소세 70만원이 빠지면 교육세·부가세까지 약 100만원이 달라집니다. <a class="figure-zoom" href="/images/diagrams/hybrid-ev-individual-consumption-tax-reduction-end.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 이 글의 근거와 기준일

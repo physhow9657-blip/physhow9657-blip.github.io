@@ -37,8 +37,10 @@ faq:
 유지비는 세 덩어리로 나뉩니다. 어디서 가장 많이 새는지 먼저 보세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/imported-used-car-annual-maintenance-cost.svg" alt="연간 유지비의 세 덩어리 인포그래픽 — 항목·연간 금액·비고, 3.0L 자동차세 779,480원, 5년 넘은 차 정비비 2배" width="1280" height="716" loading="lazy" decoding="async" />
-  <figcaption>자동차세 약 50만원, 보험 140~380만원, 정비 100~200만원. 보험료가 가장 큰 변수입니다.</figcaption>
+  <a href="/images/diagrams/imported-used-car-annual-maintenance-cost.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/imported-used-car-annual-maintenance-cost.svg" alt="연간 유지비의 세 덩어리 인포그래픽 — 항목·연간 금액·비고, 3.0L 자동차세 779,480원, 5년 넘은 차 정비비 2배" width="1280" height="716" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>자동차세 약 50만원, 보험 140~380만원, 정비 100~200만원. 보험료가 가장 큰 변수입니다. <a class="figure-zoom" href="/images/diagrams/imported-used-car-annual-maintenance-cost.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 유지비는 4개 항목으로만 보면 됩니다

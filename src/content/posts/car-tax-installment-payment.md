@@ -37,8 +37,10 @@ faq:
 분납은 총액을 줄이지 않고 회차 부담만 낮춥니다. 언제 신청하고 얼마씩 내는지 정리했습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-tax-installment-payment.svg" alt="2회를 4회로 나누는 조건 인포그래픽 — 3월 신청 → 3월 1/4 납부 → 6월 1/4 → 9월 신청·1/4 → 12월 1/4, 기본 2회 납부 연세액의 50%, 분납 4회 연세액의 25%" width="1280" height="880" loading="lazy" decoding="async" />
-  <figcaption>3·6·9·12월에 연세액의 1/4씩. 신청 기회는 3월과 9월 두 번입니다.</figcaption>
+  <a href="/images/diagrams/car-tax-installment-payment.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-tax-installment-payment.svg" alt="2회를 4회로 나누는 조건 인포그래픽 — 3월 신청 → 3월 1/4 납부 → 6월 1/4 → 9월 신청·1/4 → 12월 1/4, 기본 2회 납부 연세액의 50%, 분납 4회 연세액의 25%" width="1280" height="880" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>3·6·9·12월에 연세액의 1/4씩. 신청 기회는 3월과 9월 두 번입니다. <a class="figure-zoom" href="/images/diagrams/car-tax-installment-payment.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 자동차세 기본 납부 구조 — 연 2회

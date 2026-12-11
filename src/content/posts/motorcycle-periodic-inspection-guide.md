@@ -38,8 +38,10 @@ faq:
 검사 주기는 자동차와 다릅니다. 첫 검사 시점부터 확인하세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/motorcycle-periodic-inspection-guide.svg" alt="3년 첫 검사, 이후 2년마다 인포그래픽 — 사용신고 → 3년 → 이후 2년 → 전후 31일, 지연 기간·과태료, 2018년 이후 제작 50cc 이상" width="1280" height="862" loading="lazy" decoding="async" />
-  <figcaption>사용신고 후 3년에 첫 검사, 이후 2년마다. 검사 기간은 만료일 전후 각각 31일입니다.</figcaption>
+  <a href="/images/diagrams/motorcycle-periodic-inspection-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/motorcycle-periodic-inspection-guide.svg" alt="3년 첫 검사, 이후 2년마다 인포그래픽 — 사용신고 → 3년 → 이후 2년 → 전후 31일, 지연 기간·과태료, 2018년 이후 제작 50cc 이상" width="1280" height="862" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>사용신고 후 3년에 첫 검사, 이후 2년마다. 검사 기간은 만료일 전후 각각 31일입니다. <a class="figure-zoom" href="/images/diagrams/motorcycle-periodic-inspection-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 이 글의 근거와 제도 변화
@@ -108,8 +110,10 @@ faq:
 검사 전에는 소모품과 등화 장치를 미리 점검하세요.
 
 <figure class="post-figure">
-  <img src="/images/photos/motorcycle-service.jpg" alt="정비소에서 점검 중인 이륜차. 검사 항목은 등화·제동·배출가스 등입니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>정비소에서 점검 중인 이륜차. 검사 항목은 등화·제동·배출가스 등입니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/motorcycle-service.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/motorcycle-service.jpg" alt="정비소에서 점검 중인 이륜차. 검사 항목은 등화·제동·배출가스 등입니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>정비소에서 점검 중인 이륜차. 검사 항목은 등화·제동·배출가스 등입니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/motorcycle-service.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 출처

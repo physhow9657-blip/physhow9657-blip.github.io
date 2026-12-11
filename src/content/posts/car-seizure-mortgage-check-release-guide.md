@@ -39,8 +39,10 @@ faq:
 갑부와 을부는 보는 항목도, 지우는 방법도 다릅니다. 먼저 구분부터.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-seizure-mortgage-check-release-guide.svg" alt="갑부·을부에서 무엇을 보나 인포그래픽 — 구분·기록되는 내용·해제 방법, 등록원부 발급 → 압류 확인 → 저당 확인 → 말소 신청, 저당 말소 처리기간 즉시" width="1280" height="862" loading="lazy" decoding="async" />
-  <figcaption>압류는 갑부, 저당권은 을부에 기록됩니다. 압류는 소유자가 직접 말소할 수 없습니다.</figcaption>
+  <a href="/images/diagrams/car-seizure-mortgage-check-release-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-seizure-mortgage-check-release-guide.svg" alt="갑부·을부에서 무엇을 보나 인포그래픽 — 구분·기록되는 내용·해제 방법, 등록원부 발급 → 압류 확인 → 저당 확인 → 말소 신청, 저당 말소 처리기간 즉시" width="1280" height="862" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>압류는 갑부, 저당권은 을부에 기록됩니다. 압류는 소유자가 직접 말소할 수 없습니다. <a class="figure-zoom" href="/images/diagrams/car-seizure-mortgage-check-release-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 압류와 저당, 등록원부 어디에 적히나

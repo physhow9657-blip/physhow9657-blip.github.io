@@ -42,8 +42,10 @@ faq:
 스쿠터도 자동차와 같은 의무보험 대상입니다. 한도와 과태료를 함께 봤습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/motorcycle-mandatory-insurance-guide.svg" alt="50cc 스쿠터도 가입 대상 인포그래픽 — 대인 최대 20만원 / 대물 최대 10만원, 대인 사망 한도 1억 5,000만원, 대물 한도 2,000만원" width="1280" height="630" loading="lazy" decoding="async" />
-  <figcaption>대인 사망 1억 5,000만원, 대물 2,000만원. 미가입 과태료는 대인 20만원 + 대물 10만원이 상한입니다.</figcaption>
+  <a href="/images/diagrams/motorcycle-mandatory-insurance-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/motorcycle-mandatory-insurance-guide.svg" alt="50cc 스쿠터도 가입 대상 인포그래픽 — 대인 최대 20만원 / 대물 최대 10만원, 대인 사망 한도 1억 5,000만원, 대물 한도 2,000만원" width="1280" height="630" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>대인 사망 1억 5,000만원, 대물 2,000만원. 미가입 과태료는 대인 20만원 + 대물 10만원이 상한입니다. <a class="figure-zoom" href="/images/diagrams/motorcycle-mandatory-insurance-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 이륜차도 의무보험 대상인 이유
@@ -53,8 +55,10 @@ faq:
 배기량이 작아도 도로에서는 자동차와 같은 의무보험 대상입니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/scooter-city.jpg" alt="50cc 스쿠터도 대인Ⅰ·대물 의무보험에 가입해야 합니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>50cc 스쿠터도 대인Ⅰ·대물 의무보험에 가입해야 합니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/scooter-city.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/scooter-city.jpg" alt="50cc 스쿠터도 대인Ⅰ·대물 의무보험에 가입해야 합니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>50cc 스쿠터도 대인Ⅰ·대물 의무보험에 가입해야 합니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/scooter-city.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 - **자동차손해배상 보장법(이하 자동차손배법) 제2조제1호**: 이 법의 "자동차"는 「자동차관리법」의 적용을 받는 자동차입니다.

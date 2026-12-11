@@ -34,8 +34,10 @@ faq:
 같은 연납이라도 언제 신고하느냐에 따라 공제가 두 배 이상 차이 납니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-tax-prepayment-discount-calc.svg" alt="언제 낼수록 공제가 큰가 인포그래픽 — 1월 연납 약 4.58%, 3월 연납 약 3.77%, 6월 연납 2.5%" width="1280" height="812" loading="lazy" decoding="async" />
-  <figcaption>1월 4.58%에서 9월 1.25%까지. 1,998cc 기준 1월 연납 공제는 약 2만 3,768원입니다.</figcaption>
+  <a href="/images/diagrams/car-tax-prepayment-discount-calc.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-tax-prepayment-discount-calc.svg" alt="언제 낼수록 공제가 큰가 인포그래픽 — 1월 연납 약 4.58%, 3월 연납 약 3.77%, 6월 연납 2.5%" width="1280" height="812" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>1월 4.58%에서 9월 1.25%까지. 1,998cc 기준 1월 연납 공제는 약 2만 3,768원입니다. <a class="figure-zoom" href="/images/diagrams/car-tax-prepayment-discount-calc.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 공제는 어떻게 계산되나 — 법 조문 기준

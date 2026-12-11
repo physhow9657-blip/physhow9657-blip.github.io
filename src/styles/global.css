@@ -669,7 +669,19 @@ blockquote {
 
 /* 본문 그림(인포그래픽·사진) + 캡션 */
 .post-figure {
-  margin: 2.25rem 0;
+  /* 좁은 본문 칸에서 그림이 조금이라도 넓게 보이도록 컨테이너 여백까지 사용 */
+  margin: 2.25rem -1.15rem;
+}
+
+.post-figure a {
+  display: block;
+}
+
+.post-figure .figure-zoom {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
 }
 
 .post-figure img {

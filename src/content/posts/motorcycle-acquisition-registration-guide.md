@@ -38,8 +38,10 @@ faq:
 이륜차는 배기량으로 세율이 갈립니다. 50cc 미만은 아예 과세 대상이 아닙니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/motorcycle-acquisition-registration-guide.svg" alt="배기량에 따라 2% vs 5% 인포그래픽 — 125cc 이하 (12kW 이하) 2%, 125cc 초과 5%, 50cc 미만 (4kW 이하) 과세 제외" width="1280" height="750" loading="lazy" decoding="async" />
-  <figcaption>125cc 이하 2%, 125cc 초과 5%. 중고 이륜차는 매수일부터 15일 안에 변경신고해야 합니다.</figcaption>
+  <a href="/images/diagrams/motorcycle-acquisition-registration-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/motorcycle-acquisition-registration-guide.svg" alt="배기량에 따라 2% vs 5% 인포그래픽 — 125cc 이하 (12kW 이하) 2%, 125cc 초과 5%, 50cc 미만 (4kW 이하) 과세 제외" width="1280" height="750" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>125cc 이하 2%, 125cc 초과 5%. 중고 이륜차는 매수일부터 15일 안에 변경신고해야 합니다. <a class="figure-zoom" href="/images/diagrams/motorcycle-acquisition-registration-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 배기량별 취득세율 — 경차 감면은 없습니다

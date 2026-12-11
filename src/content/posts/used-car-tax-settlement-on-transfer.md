@@ -36,8 +36,10 @@ faq:
 거래일 하루 차이로 6월분 세금 부담이 갈립니다. 일할 계산 구조를 봤습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/used-car-tax-settlement-on-transfer.svg" alt="사고팔 때 세금은 누가 내나 인포그래픽 — 양도일 전 → 양도일 당일 → 양도일 이후 → 연납·선납, 일할 세액 = 기분 세액 × 소유일수 ÷ 기분 일수, 일할 세액이 이보다 작으면 2,000원" width="1280" height="854" loading="lazy" decoding="async" />
-  <figcaption>양도일 당일분은 산 사람이 부담합니다. 일할 세액이 2,000원 미만이면 징수하지 않습니다.</figcaption>
+  <a href="/images/diagrams/used-car-tax-settlement-on-transfer.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/used-car-tax-settlement-on-transfer.svg" alt="사고팔 때 세금은 누가 내나 인포그래픽 — 양도일 전 → 양도일 당일 → 양도일 이후 → 연납·선납, 일할 세액 = 기분 세액 × 소유일수 ÷ 기분 일수, 일할 세액이 이보다 작으면 2,000원" width="1280" height="854" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>양도일 당일분은 산 사람이 부담합니다. 일할 세액이 2,000원 미만이면 징수하지 않습니다. <a class="figure-zoom" href="/images/diagrams/used-car-tax-settlement-on-transfer.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 납세의무자와 과세기간

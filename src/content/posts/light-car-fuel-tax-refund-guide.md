@@ -40,8 +40,10 @@ faq:
 환급은 카드 한 장으로 정해집니다. 한도와 소진 주행거리를 같이 봤습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/light-car-fuel-tax-refund-guide.svg" alt="리터당 250원, 연 30만원 인포그래픽 — 리터당 환급 250원, 연간 한도 30만원, 한도 소진 주행거리 16,800km" width="1280" height="854" loading="lazy" decoding="async" />
-  <figcaption>리터당 250원, 연 30만원 한도. 연비 14km/L면 약 16,800km에서 한도에 닿습니다.</figcaption>
+  <a href="/images/diagrams/light-car-fuel-tax-refund-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/light-car-fuel-tax-refund-guide.svg" alt="리터당 250원, 연 30만원 인포그래픽 — 리터당 환급 250원, 연간 한도 30만원, 한도 소진 주행거리 16,800km" width="1280" height="854" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>리터당 250원, 연 30만원 한도. 연비 14km/L면 약 16,800km에서 한도에 닿습니다. <a class="figure-zoom" href="/images/diagrams/light-car-fuel-tax-refund-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 환급 대상 — 차량 기준과 소유 요건

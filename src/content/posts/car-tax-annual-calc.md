@@ -36,8 +36,10 @@ faq:
 배기량 구간만 확인하면 연 세액이 대략 나옵니다. 세율과 예시 금액을 함께 봤습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-tax-annual-calc.svg" alt="배기량으로 계산하는 연 세액 인포그래픽 — 1,000cc 이하 80원, 1,000cc 초과 ~ 1,600cc 이하 140원, 1,600cc 초과 200원" width="1280" height="916" loading="lazy" decoding="async" />
-  <figcaption>1,600cc 초과는 cc당 200원. 1,998cc 519,480원, 2,998cc 779,480원(지방교육세 포함).</figcaption>
+  <a href="/images/diagrams/car-tax-annual-calc.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-tax-annual-calc.svg" alt="배기량으로 계산하는 연 세액 인포그래픽 — 1,000cc 이하 80원, 1,000cc 초과 ~ 1,600cc 이하 140원, 1,600cc 초과 200원" width="1280" height="916" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>1,600cc 초과는 cc당 200원. 1,998cc 519,480원, 2,998cc 779,480원(지방교육세 포함). <a class="figure-zoom" href="/images/diagrams/car-tax-annual-calc.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 계산식과 세율

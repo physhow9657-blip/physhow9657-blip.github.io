@@ -35,8 +35,10 @@ faq:
 할인은 특약 하나보다 조건을 맞춘 비교에서 나옵니다. 확인 순서대로 보세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/imported-car-insurance-discount-tips.svg" alt="보험료 줄이는 확인 순서 인포그래픽 — 마일리지 특약 → 자기부담금 → 특약 구성 → 같은 담보로 견적, 할인 특약 점검 6가지, 마일리지 환급 증빙 사진" width="1280" height="688" loading="lazy" decoding="async" />
-  <figcaption>마일리지 → 자기부담금 → 특약 → 같은 담보 견적. 수입차는 자기부담금 조건을 특히 확인해야 합니다.</figcaption>
+  <a href="/images/diagrams/imported-car-insurance-discount-tips.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/imported-car-insurance-discount-tips.svg" alt="보험료 줄이는 확인 순서 인포그래픽 — 마일리지 특약 → 자기부담금 → 특약 구성 → 같은 담보로 견적, 할인 특약 점검 6가지, 마일리지 환급 증빙 사진" width="1280" height="688" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>마일리지 → 자기부담금 → 특약 → 같은 담보 견적. 수입차는 자기부담금 조건을 특히 확인해야 합니다. <a class="figure-zoom" href="/images/diagrams/imported-car-insurance-discount-tips.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 보험료는 무엇으로 정해지나

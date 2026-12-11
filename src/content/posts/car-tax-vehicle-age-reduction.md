@@ -44,8 +44,10 @@ faq:
 차령이 쌓일수록 세액이 어떻게 줄어드는지 계단식으로 봤습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-tax-vehicle-age-reduction.svg" alt="차령 3년부터 매년 5% 인포그래픽 — 차령 3년 5%, 차령 5년 15%, 차령 8년 30%" width="1280" height="874" loading="lazy" decoding="async" />
-  <figcaption>차령 3년 5%부터 12년 이상 50%까지. 1,998cc는 519,480원에서 259,740원까지 내려갑니다.</figcaption>
+  <a href="/images/diagrams/car-tax-vehicle-age-reduction.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-tax-vehicle-age-reduction.svg" alt="차령 3년부터 매년 5% 인포그래픽 — 차령 3년 5%, 차령 5년 15%, 차령 8년 30%" width="1280" height="874" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>차령 3년 5%부터 12년 이상 50%까지. 1,998cc는 519,480원에서 259,740원까지 내려갑니다. <a class="figure-zoom" href="/images/diagrams/car-tax-vehicle-age-reduction.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 법 조문 계산식 — 기분세액 기준

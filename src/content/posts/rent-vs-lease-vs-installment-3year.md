@@ -37,8 +37,10 @@ faq:
 월 납입금만 보면 판단을 틀립니다. 소유와 반납의 차이를 나란히 놓았습니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/rent-vs-lease-vs-installment-3year.svg" alt="4,000만원 차 3년 실비용 인포그래픽 — 할부 / 렌트·리스, 할부 실질 월 비용 79~90만원, 렌트·리스 비교 항목 보증금·선수금" width="1280" height="716" loading="lazy" decoding="async" />
-  <figcaption>할부는 잔존가치를 회수하고, 렌트·리스는 만기에 반납합니다. 월 납입금이 할부 실질 비용보다 낮아야 유리합니다.</figcaption>
+  <a href="/images/diagrams/rent-vs-lease-vs-installment-3year.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/rent-vs-lease-vs-installment-3year.svg" alt="4,000만원 차 3년 실비용 인포그래픽 — 할부 / 렌트·리스, 할부 실질 월 비용 79~90만원, 렌트·리스 비교 항목 보증금·선수금" width="1280" height="716" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>할부는 잔존가치를 회수하고, 렌트·리스는 만기에 반납합니다. 월 납입금이 할부 실질 비용보다 낮아야 유리합니다. <a class="figure-zoom" href="/images/diagrams/rent-vs-lease-vs-installment-3year.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 세 가지 방식은 이렇게 다릅니다

@@ -37,8 +37,10 @@ faq:
 한도가 얼마이고, 넘으면 누가 내는지 금액으로 보여줍니다.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/car-insurance-liability-limit-guide.svg" alt="법정 최소 한도와 초과분 인포그래픽 — 대인 사망·후유장애 1급 1억 5,000만원, 대인 부상 1급 3,000만원, 대물 법정 최소 한도 2,000만원" width="1280" height="796" loading="lazy" decoding="async" />
-  <figcaption>대물 손해 6,000만원·과실 100% 가정. 법정 최소 한도 2,000만원을 넘는 4,000만원은 운행자 몫입니다.</figcaption>
+  <a href="/images/diagrams/car-insurance-liability-limit-guide.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/car-insurance-liability-limit-guide.svg" alt="법정 최소 한도와 초과분 인포그래픽 — 대인 사망·후유장애 1급 1억 5,000만원, 대인 부상 1급 3,000만원, 대물 법정 최소 한도 2,000만원" width="1280" height="796" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>대물 손해 6,000만원·과실 100% 가정. 법정 최소 한도 2,000만원을 넘는 4,000만원은 운행자 몫입니다. <a class="figure-zoom" href="/images/diagrams/car-insurance-liability-limit-guide.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 배상 책임은 누구에게 — 법의 출발점

@@ -38,8 +38,10 @@ faq:
 시야가 안 닦이는 원인은 대부분 셋 중 하나입니다. 순서대로 확인하세요.
 
 <figure class="post-figure">
-  <img src="/images/diagrams/winter-car-supplies-wiper-washer-defog.svg" alt="안 닦이는 이유는 셋 인포그래픽 — 와이퍼 → 워셔액 → 김서림 → 보조 수단, 워셔액 어는점 기준 최저기온, 어는점이 올라감 물 섞으면" width="1280" height="688" loading="lazy" decoding="async" />
-  <figcaption>와이퍼 고무 → 워셔액 어는점 → 김서림. 방지제보다 에어컨 제습과 외기 모드가 먼저입니다.</figcaption>
+  <a href="/images/diagrams/winter-car-supplies-wiper-washer-defog.svg" target="_blank" rel="noopener">
+    <img src="/images/diagrams/winter-car-supplies-wiper-washer-defog.svg" alt="안 닦이는 이유는 셋 인포그래픽 — 와이퍼 → 워셔액 → 김서림 → 보조 수단, 워셔액 어는점 기준 최저기온, 어는점이 올라감 물 섞으면" width="1280" height="688" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>와이퍼 고무 → 워셔액 어는점 → 김서림. 방지제보다 에어컨 제습과 외기 모드가 먼저입니다. <a class="figure-zoom" href="/images/diagrams/winter-car-supplies-wiper-washer-defog.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 ## 증상으로 원인 찾기
@@ -56,8 +58,10 @@ faq:
 겨울 아침에는 고무가 굳어 유리에 붙어 있습니다.
 
 <figure class="post-figure">
-  <img src="/images/photos/winter-wiper-washer.jpg" alt="성에가 낀 앞유리와 와이퍼. 무리하게 작동하면 고무가 갈라질 수 있습니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>성에가 낀 앞유리와 와이퍼. 무리하게 작동하면 고무가 갈라질 수 있습니다. (AI 생성 이미지)</figcaption>
+  <a href="/images/photos/winter-wiper-washer.jpg" target="_blank" rel="noopener">
+    <img src="/images/photos/winter-wiper-washer.jpg" alt="성에가 낀 앞유리와 와이퍼. 무리하게 작동하면 고무가 갈라질 수 있습니다. (AI 생성 이미지)" width="1600" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>성에가 낀 앞유리와 와이퍼. 무리하게 작동하면 고무가 갈라질 수 있습니다. (AI 생성 이미지) <a class="figure-zoom" href="/images/photos/winter-wiper-washer.jpg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 증상을 나눠 보면 "용품을 사야 하는 경우"와 "설정만 바꾸면 되는 경우"가 갈립니다. 김서림은 대부분 설정 문제입니다.
