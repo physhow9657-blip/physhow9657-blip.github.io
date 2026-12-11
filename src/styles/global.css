@@ -879,10 +879,12 @@ blockquote {
     align-items: start;
   }
 
-  /* 제목·리드·요약은 본문 칸과 같은 폭으로 묶어 한 줄이 지나치게 길어지지 않게 합니다. */
+  /* 제목·메타·리드·요약·상단 목차는 본문 칸과 같은 폭으로 묶어 한 줄이 지나치게 길어지지 않게 합니다. */
   .post__title,
+  .post__meta,
   .post__lead,
-  .summary-box {
+  .summary-box,
+  .post > .toc {
     max-width: var(--post-body-width);
   }
 
