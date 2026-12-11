@@ -15,8 +15,10 @@ const hasH3 = items.some((heading) => heading.depth === 3);
 
 {
   items.length > 2 && (
-    <nav class={sticky ? 'toc toc--sticky' : 'toc'} aria-label="목차">
-      <details open={!sticky}>
+    <nav class={sticky ? 'toc toc--sticky' : 'toc toc--inline'} aria-label="목차">
+      {/* 데스크톱에서는 오른쪽 고정 목차(.toc--sticky)만, 그 아래 폭에서는 상단 목차(.toc--inline)만 보입니다.
+          두 목차 모두 펼친 상태로 두고, 접기는 독자가 summary를 눌러 선택합니다. */}
+      <details open>
         <summary>목차 {hasH3 ? '(소제목 포함)' : ''}</summary>
         <ol>
           {items.map((heading) => (
