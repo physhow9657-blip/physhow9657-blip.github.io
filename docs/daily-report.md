@@ -1,5 +1,27 @@
 # 일일 초안 보고서
 
+## 2026-12-13 (자동 실행) — 글 1편 초안 작성 (draft: true)
+- **주제/파일**: 키워드맵 §7 #37 "엔진 경고등 색깔별 의미" / `src/content/posts/engine-warning-light-colors-guide.md` (draft: true, category: running). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
+- **근거 출처** (**원문 직접 열람 실패 — WebSearch 결과 요약으로만 확인**):
+  - ISO 2575 색 정의 — https://www.iso.org/standard/68409.html (1995판 샘플 https://cdn.standards.iteh.ai/samples/22722/7967727f756244fba303b6fa437f478b/ISO-2575-1995.pdf)
+  - 현대 취급설명서 엔진 과열 조치 — https://ownersmanual.hyundai.com/full_webhelp/LX3/2026/ko_KR/emergency_situations_if_the_engine_overheats.html
+  - 현대 취급설명서 오일 압력 경고등 — https://ownersmanual.hyundai.com/full_webhelp/LX3/2026/ko_KR/topic_rs5_jq2_cbc.html
+  - 기아 취급설명서 에어백 경고등 약 6초 — https://ownersmanual.kia.com/full_webhelp/MQ4/2022/ko_KR/topics/t00530.html
+  - 기아 영문 설명서 MIL 방치 시 촉매 손상 — https://ownersmanual.kia.com/full_webhelp/KA4/2024/en_GB/topics/t00901.html
+  - 국토교통부 TPMS 의무장착 Q&A — https://www.molit.go.kr/USR/policyTarget/dtl.jsp?idx=492
+- **확인이 안 되어 뺀 내용/불확실한 사실**:
+  - 정비 비용 숫자 전부 제외("업체별 편차, 견적 확인 필요")
+  - 엔진 점검등 깜빡임 = 실화 가능성·운행 중지 권고는 해외 2차 자료 기반(한국어 제작사 원문 미확인)
+  - 충전 경고등 조치는 기아 영문 설명서 요약만, 브레이크액 부족 시 "주행 금지"는 검색 요약만
+  - 한국 법령상 TPMS 조문 번호·계기판 경고등 색 기준 미확인(인용 안 함)
+- **사람이 검토할 부분**:
+  1. 현대·기아 설명서·molit 원문을 직접 열어 대조(과열 6단계, 오일 압력, 에어백 6초, 브레이크) — 에이전트 환경에서 해당 도메인 접속 차단(ENOTFOUND)
+  2. ISO 2575 2021판 기준 서술 적절성
+  3. 깜빡이는 엔진 점검등 단락의 "운행을 멈추라" 표현 수위
+  4. 제목 약 55자(권장 하단), ctaType: none 적절성
+  5. 별도 opus 검증 미실시(§9). 발행하려면 draft: false 로 직접 전환
+- **npm run build**: 성공 (56 pages built, 초안은 빌드 대상 제외)
+
 ## 2026-12-12 (자동 실행) — 글 1편 초안 작성 (draft: true)
 - **주제/파일**: 키워드맵 §7 #29 "자동차보험 갱신 시기와 보험료 변동 — 만기 30일 전 체크리스트" / `src/content/posts/car-insurance-renewal-checklist.md` (draft: true, category: insurance). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
 - **근거 출처** (2026-12-12 열람):
