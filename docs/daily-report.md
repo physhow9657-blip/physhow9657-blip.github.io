@@ -1,5 +1,27 @@
 # 일일 초안 보고서
 
+## 2026-12-14 (자동 실행) — 글 1편 초안 작성 (draft: true)
+- **주제/파일**: 키워드맵 §7 #35 "자동차 배터리 방전 — 점프 순서·교체 시기·교체 비용" / `src/content/posts/car-battery-discharge-jump-start-guide.md` (draft: true, category: running). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
+- **근거 출처** (**원문 직접 열람 실패 — 검색 결과 요약으로만 확인**, ownersmanual 도메인 접속 차단 ENOTFOUND):
+  - 현대 DN8 2025 점프 스타트 — https://ownersmanual.hyundai.com/full_webhelp/DN8/2025/ko_KR/id30acfcf3cbd.html
+  - 현대 NE1N 2026 — https://ownersmanual.hyundai.com/full_webhelp/NE1N/2026/ko_KR/id30acfcf3cbd.html
+  - 현대 DN8HEV 2026(하이브리드) — https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2026/ko_KR/id30acfcf3cbd.html
+  - 현대 NE1 2026(전기차) — https://ownersmanual.hyundai.com/full_webhelp/NE1/2026/ko_KR/id23C5E0NA0UI.html
+  - 현대 NX4 2026(배터리 센서·ISG) — https://ownersmanual.hyundai.com/full_webhelp/NX4/2026/ko_KR/id832a2756efd.html
+  - 기아 SP3 2026 점프 케이블 연결 순서 — https://ownersmanual.kia.com/full_webhelp/SP3/2026/ko_KR/topics/t00935.html
+  - 기아 배터리 관리 문구는 여러 설명서의 검색 요약 기반
+- **확인이 안 되어 뺀 내용/불확실한 사실**:
+  - 교체 주기(통상 3~4년 등)·교체 비용 금액: 공식 근거 없어 숫자 제외("점검 결과·견적 확인")
+  - 정상 전압 수치, 블랙박스 저전압 차단값, 보험 긴급출동 연간 횟수, 전기차로 다른 차 점프 가능 여부, AGM 교체 규격("확인 필요" 표기)
+  - 한국소비자원·한국교통안전공단 공식 안내 미확보
+- **사람이 검토할 부분**:
+  1. 현대·기아 설명서 원문 대조: 연결·분리 순서, 방전 차량 "- 충전 단자/차체 금속" 접지 표현, 하이브리드 12V BATT RESET 후 30초, READY 약 30분, 하이브리드로 타 차 점프 금지 경고, ISG 정품 배터리 문구 (대조 후 본문 "(검색 요약 기반)" 표기 수정)
+  2. 표의 하이브리드·전기차 행은 현대 일부 차종만 근거 — 기아·타 연식 적용 여부 확인
+  3. 계산기 링크 문장이 주제와 거리 있어 자연스러운지 확인
+  4. instaKeyword "none" 처리, 분량(공백 제외 약 2,850자, URL 약 400자 포함)
+  5. 별도 opus 검증 미실시(§9). 안전 관련 절차 글이므로 원문 대조 후 draft: false 로 직접 전환
+- **npm run build**: 성공 (57 pages built, 초안은 빌드 대상 제외)
+
 ## 2026-12-13 (자동 실행) — 글 1편 초안 작성 (draft: true)
 - **주제/파일**: 키워드맵 §7 #37 "엔진 경고등 색깔별 의미" / `src/content/posts/engine-warning-light-colors-guide.md` (draft: true, category: running). 글 작성·조사는 CLAUDE.md §9에 따라 opus 에이전트에 위임.
 - **근거 출처** (**원문 직접 열람 실패 — WebSearch 결과 요약으로만 확인**):
