@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" viewBox="0 0 1280 880" role="img" aria-labelledby="t d">
+<title id="t">경고등 색 3단계와 대처 순서</title>
+<desc id="d">빨강은 정차·확인, 노랑은 곧 점검, 초록·파랑은 작동 표시. 엔진 점검등은 계속 켜짐과 깜빡임을 나눠 판단합니다.</desc>
+<rect x="0" y="0" width="1280" height="880" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="1280" height="8" rx="0" fill="#0d3f67"/>
+<text x="64" y="74" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#d94f04" text-anchor="start" letter-spacing="1.6">경고등 색깔</text>
+<text x="1216" y="74" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="600" fill="#626b7b" text-anchor="end">AutoCost Lab</text>
+<text x="64" y="124" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="40" font-weight="700" fill="#12151c" text-anchor="start">색 3단계로 보는 대처 순서</text>
+<text x="64" y="162" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="21" font-weight="400" fill="#626b7b" text-anchor="start">빨강은 정차·확인, 노랑은 곧 점검, 초록·파랑은 작동 표시 — 깜빡이면 한 단계 더 급하게 봅니다</text>
+
+<rect x="64" y="196" width="368" height="286" rx="18" fill="#f6f7f9"/>
+<rect x="64" y="196" width="368" height="10" rx="5" fill="#d92d20"/>
+<circle cx="102" cy="254" r="20" fill="#d92d20"/>
+<text x="134" y="262" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="23" font-weight="700" fill="#12151c" text-anchor="start">빨강 — 위험</text>
+<text x="88" y="312" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="14" font-weight="600" fill="#9aa4b2" text-anchor="start">대표 경고등</text>
+<text x="88" y="344" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#12151c" text-anchor="start">오일 압력 · 수온</text>
+<text x="88" y="370" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#12151c" text-anchor="start">브레이크 · 충전</text>
+<text x="88" y="418" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="14" font-weight="600" fill="#9aa4b2" text-anchor="start">대처</text>
+<text x="88" y="450" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#12151c" text-anchor="start">안전한 곳에 정차 후</text>
+<text x="88" y="476" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#12151c" text-anchor="start">원인 확인</text>
+
+<rect x="456" y="196" width="368" height="286" rx="18" fill="#f6f7f9"/>
+<rect x="456" y="196" width="368" height="10" rx="5" fill="#f5a524"/>
+<circle cx="494" cy="254" r="20" fill="#f5a524"/>
+<text x="526" y="262" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="23" font-weight="700" fill="#12151c" text-anchor="start">노랑 — 주의</text>
+<text x="480" y="312" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="14" font-weight="600" fill="#9aa4b2" text-anchor="start">대표 경고등</text>
+<text x="480" y="344" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#12151c" text-anchor="start">엔진 점검등 · ABS</text>
+<text x="480" y="370" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#12151c" text-anchor="start">타이어 공기압 · 연료 부족</text>
+<text x="480" y="418" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="14" font-weight="600" fill="#9aa4b2" text-anchor="start">대처</text>
+<text x="480" y="450" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#12151c" text-anchor="start">대개 주행은 되지만</text>
+<text x="480" y="476" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#12151c" text-anchor="start">곧 점검</text>
+
+<rect x="848" y="196" width="368" height="286" rx="18" fill="#f6f7f9"/>
+<rect x="848" y="196" width="368" height="10" rx="5" fill="#17a34a"/>
+<circle cx="886" cy="254" r="20" fill="#17a34a"/>
+<text x="918" y="262" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="23" font-weight="700" fill="#12151c" text-anchor="start">초록·파랑 — 표시</text>
+<text x="872" y="312" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="14" font-weight="600" fill="#9aa4b2" text-anchor="start">대표 표시등</text>
+<text x="872" y="344" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#12151c" text-anchor="start">방향지시등 · 미등</text>
+<text x="872" y="370" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="400" fill="#12151c" text-anchor="start">상향등(파랑)</text>
+<text x="872" y="418" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="14" font-weight="600" fill="#9aa4b2" text-anchor="start">대처</text>
+<text x="872" y="450" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="18" font-weight="700" fill="#12151c" text-anchor="start">조치 필요 없음</text>
+<text x="872" y="476" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">장치가 켜졌다는 표시</text>
+
+<text x="64" y="556" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="24" font-weight="700" fill="#12151c" text-anchor="start">엔진 점검등은 켜짐과 깜빡임을 나눠 봅니다</text>
+<rect x="64" y="580" width="560" height="216" rx="16" fill="#f6f7f9"/>
+<rect x="64" y="580" width="560" height="10" rx="5" fill="#e8b10f"/>
+<text x="88" y="624" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">계속 켜짐</text>
+<text x="88" y="658" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">배출가스·엔진 제어 계통 이상. 장시간 두면</text>
+<text x="88" y="684" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">배기 계통이 손상되고 주행성능·연비에 영향</text>
+<text x="88" y="716" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="700" fill="#12151c" text-anchor="start">→ 가까운 시일 안에 점검</text>
+<text x="88" y="756" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#9aa4b2" text-anchor="start">시동 때 약 3초 켜졌다 꺼지는 것은 자가점검</text>
+
+<rect x="656" y="580" width="560" height="216" rx="16" fill="#f6f7f9"/>
+<rect x="656" y="580" width="560" height="10" rx="5" fill="#d94f04"/>
+<text x="680" y="624" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="20" font-weight="700" fill="#12151c" text-anchor="start">깜빡임</text>
+<text x="680" y="658" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">실화(점화 불량) 가능성. 촉매 장치가 손상되어</text>
+<text x="680" y="684" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="16" font-weight="400" fill="#626b7b" text-anchor="start">출력이 떨어질 수 있다고 제작사가 경고</text>
+<text x="680" y="716" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="17" font-weight="700" fill="#12151c" text-anchor="start">→ 떨림·출력 저하가 함께면 정차 후 견인 고려</text>
+<text x="680" y="756" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="15" font-weight="400" fill="#9aa4b2" text-anchor="start">주유 직후라면 연료 주입구 캡부터 확인</text>
+
+<text x="64" y="840" font-family="'Pretendard','Pretendard Variable','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="14" font-weight="400" fill="#9aa4b2" text-anchor="start">색·모양·의미는 차종·연식마다 다릅니다. 최종 판단은 내 차 취급설명서 기준. 출처: ISO 2575, 현대·기아 취급설명서, 국토교통부</text>
+</svg>
